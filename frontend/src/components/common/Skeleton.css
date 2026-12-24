@@ -1,0 +1,145 @@
+/* ============================================================
+   SKELETON LOADING EFFECTS
+   ============================================================ */
+
+   .skeleton-base {
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+}
+
+.skeleton-base::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.08),
+        transparent
+    );
+    animation: skeleton-shimmer 2s infinite cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes skeleton-shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+.skeleton-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.mt-2 { margin-top: 5px; }
+
+/* ── Course Card Skeleton ────────────────────────────────── */
+.skeleton-course-card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 24px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.skeleton-thumb {
+    height: 200px;
+    background: rgba(255, 255, 255, 0.03);
+    position: relative;
+    overflow: hidden;
+}
+.skeleton-thumb::after {
+    content: ''; position: absolute; inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.06), transparent);
+    animation: skeleton-shimmer 2s infinite;
+}
+
+.skeleton-card-body {
+    padding: 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.skeleton-title {
+    margin-bottom: 20px;
+}
+
+.skeleton-rating-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.skeleton-stats-row {
+    display: flex;
+    gap: 16px;
+    margin-top: auto;
+}
+
+.skeleton-card-footer {
+    padding: 20px 24px;
+    background: rgba(255, 255, 255, 0.01);
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.skeleton-instructor-strip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.skeleton-instructor-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* ── Blog Post Skeleton ──────────────────────────────────── */
+.skeleton-blog-post {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.skeleton-blog-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.skeleton-blog-title {
+    margin-bottom: 16px;
+}
+
+.skeleton-blog-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.skeleton-tags {
+    display: flex;
+    gap: 10px;
+}

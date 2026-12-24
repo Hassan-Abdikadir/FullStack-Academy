@@ -1,0 +1,79 @@
+/* ================================================================
+   AI VOICE SEARCH MODAL — Speech Recognition
+================================================================ */
+
+.voice-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: voiceFadeIn 0.25s ease-out;
+}
+
+@keyframes voiceFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.voice-modal-card {
+  width: 100%;
+  max-width: 380px;
+  background: rgba(8, 14, 44, 0.95);
+  border: 1px solid rgba(5, 99, 243, 0.3);
+  border-radius: 24px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8), 0 0 40px rgba(5, 99, 243, 0.25);
+  position: relative;
+}
+
+.voice-mic-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0563f3, #7c3aed);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(5, 99, 243, 0.4);
+  position: relative;
+  cursor: pointer;
+}
+
+.voice-mic-circle.listening {
+  animation: voicePulse 1.2s infinite ease-in-out;
+  background: linear-gradient(135deg, #ef4444, #f59e0b);
+  box-shadow: 0 10px 35px rgba(239, 68, 68, 0.5);
+}
+
+@keyframes voicePulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+  70% { transform: scale(1.08); box-shadow: 0 0 0 20px rgba(239, 68, 68, 0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+.voice-transcript-text {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+  min-height: 48px;
+  margin: 16px 0;
+}
+
+/* Light Mode Overrides */
+html[class*="-light-mode"] .voice-modal-card {
+  background: #ffffff !important;
+  border-color: rgba(5, 99, 243, 0.25) !important;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.15) !important;
+}
+html[class*="-light-mode"] .voice-transcript-text {
+  color: #0f172a !important;
+}

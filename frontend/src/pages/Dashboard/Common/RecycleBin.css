@@ -1,0 +1,707 @@
+/* ════════════════════════════════════════════════
+   RECYCLE BIN — 2026 PREMIUM DESIGN SYSTEM
+   ════════════════════════════════════════════════ */
+
+.rb-root {
+    padding: 2.5rem;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+    color: #fff;
+    font-family: 'Inter', 'Outfit', system-ui, sans-serif;
+}
+
+/* ── Ambient Backgrounds ── */
+.rb-ambient-1 {
+    position: fixed;
+    top: -200px;
+    left: -200px;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(244, 63, 94, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+    animation: drift1 12s ease-in-out infinite alternate;
+}
+.rb-ambient-2 {
+    position: fixed;
+    bottom: -150px;
+    right: -150px;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.07) 0%, transparent 70%);
+    pointer-events: none;
+    animation: drift2 15s ease-in-out infinite alternate;
+}
+@keyframes drift1 { from { transform: translate(0, 0); } to { transform: translate(60px, 80px); } }
+@keyframes drift2 { from { transform: translate(0, 0); } to { transform: translate(-60px, -80px); } }
+
+/* ════════════════════════════════════════════════
+   HEADER
+   ════════════════════════════════════════════════ */
+.rb-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+    padding: 2rem 2.5rem;
+    background: rgba(255, 255, 255, 0.025);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 28px;
+    position: relative;
+    overflow: hidden;
+}
+.rb-header::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(244, 63, 94, 0.5), rgba(99, 102, 241, 0.5), transparent);
+}
+
+.rb-header-left {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.rb-header-icon-wrap {
+    width: 64px;
+    height: 64px;
+    border-radius: 20px;
+    background: rgba(244, 63, 94, 0.12);
+    border: 1px solid rgba(244, 63, 94, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex-shrink: 0;
+    box-shadow: 0 8px 24px rgba(244, 63, 94, 0.2);
+}
+.rb-header-icon-glow {
+    position: absolute;
+    inset: -1px;
+    border-radius: 20px;
+    background: conic-gradient(from 0deg, rgba(244,63,94,0.4), transparent, rgba(99,102,241,0.4), transparent);
+    z-index: -1;
+    animation: spin-glow 4s linear infinite;
+    opacity: 0.7;
+}
+@keyframes spin-glow { to { transform: rotate(360deg); } }
+
+.rb-title {
+    font-size: 2.2rem;
+    font-weight: 900;
+    letter-spacing: -1px;
+    margin: 0 0 4px;
+    background: linear-gradient(135deg, #fff 0%, rgba(244, 63, 94, 0.8) 60%, rgba(99,102,241,0.8) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+.rb-subtitle {
+    font-size: 0.83rem;
+    color: rgba(255, 255, 255, 0.4);
+    font-weight: 500;
+    margin: 0;
+}
+
+.rb-header-right {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+/* ── Stats ── */
+.rb-stats-row {
+    display: flex;
+    gap: 0.75rem;
+}
+.rb-stat-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    cursor: default;
+    transition: all 0.25s;
+}
+.rb-stat-chip:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--stat-color, rgba(255,255,255,0.15));
+    box-shadow: 0 4px 16px color-mix(in srgb, var(--stat-color, #fff) 25%, transparent);
+}
+.rb-stat-value {
+    font-size: 1rem;
+    font-weight: 900;
+}
+.rb-stat-label {
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.4);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ── Search ── */
+.rb-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    padding: 10px 16px;
+    width: 260px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+.rb-search:focus-within {
+    border-color: rgba(244, 63, 94, 0.4);
+    box-shadow: 0 0 0 3px rgba(244, 63, 94, 0.08);
+}
+.rb-search-icon { color: rgba(255, 255, 255, 0.3); flex-shrink: 0; }
+.rb-search-input {
+    background: none;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 0.88rem;
+    width: 100%;
+}
+.rb-search-input::placeholder { color: rgba(255, 255, 255, 0.3); }
+
+/* ── Refresh btn ── */
+.rb-refresh-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: rgba(255,255,255,0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s;
+    flex-shrink: 0;
+}
+.rb-refresh-btn:hover {
+    background: rgba(99,102,241,0.12);
+    border-color: rgba(99,102,241,0.3);
+    color: #6366f1;
+    box-shadow: 0 4px 16px rgba(99,102,241,0.2);
+}
+
+/* ════════════════════════════════════════════════
+   FILTER TABS
+   ════════════════════════════════════════════════ */
+.rb-filters {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 2.5rem;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+}
+.rb-filters::-webkit-scrollbar { display: none; }
+
+.rb-filter-btn {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 18px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.83rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    position: relative;
+    transition: all 0.25s;
+    overflow: hidden;
+}
+.rb-filter-btn:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.9);
+    border-color: rgba(255,255,255,0.12);
+}
+.rb-filter-active {
+    background: rgba(244, 63, 94, 0.1) !important;
+    border-color: rgba(244, 63, 94, 0.3) !important;
+    color: #f43f5e !important;
+    box-shadow: 0 4px 16px rgba(244, 63, 94, 0.14);
+}
+.rb-filter-underline {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #f43f5e, transparent);
+    border-radius: 2px;
+}
+.rb-filter-count {
+    background: rgba(244, 63, 94, 0.2);
+    color: #f43f5e;
+    font-size: 0.68rem;
+    font-weight: 900;
+    padding: 2px 7px;
+    border-radius: 20px;
+    min-width: 20px;
+    text-align: center;
+}
+
+/* ════════════════════════════════════════════════
+   GRID
+   ════════════════════════════════════════════════ */
+.rb-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 1.5rem;
+}
+
+/* ════════════════════════════════════════════════
+   TRASH CARD
+   ════════════════════════════════════════════════ */
+.rb-card {
+    background: rgba(255, 255, 255, 0.025);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 24px;
+    padding: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    position: relative;
+    overflow: hidden;
+    cursor: default;
+    transition: border-color 0.3s;
+}
+.rb-card:hover {
+    border-color: var(--card-border, rgba(255,255,255,0.15));
+}
+.rb-card-glow {
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--card-color, #6366f1) 0%, transparent 70%);
+    opacity: 0.12;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+.rb-card:hover .rb-card-glow { opacity: 0.22; }
+
+/* Top row */
+.rb-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.rb-type-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 10px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.rb-days-badge {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+.rb-days-safe    { background: rgba(16,185,129,0.1); color: #10b981; border: 1px solid rgba(16,185,129,0.2); }
+.rb-days-warning { background: rgba(245,158,11,0.1); color: #f59e0b; border: 1px solid rgba(245,158,11,0.2); }
+.rb-days-critical{ background: rgba(244,63,94,0.1);  color: #f43f5e; border: 1px solid rgba(244,63,94,0.2); animation: blink 1.2s infinite; }
+
+@keyframes blink { 0%,100% { opacity:1; } 50% { opacity:0.5; } }
+
+/* Icon */
+.rb-icon-wrap {
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex-shrink: 0;
+    align-self: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+.rb-icon-pulse {
+    position: absolute;
+    inset: -4px;
+    border-radius: 22px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    filter: blur(10px);
+}
+.rb-card:hover .rb-icon-pulse {
+    opacity: 0.3;
+    animation: pulse-icon 1.5s ease-in-out infinite;
+}
+@keyframes pulse-icon { 0%,100% { opacity:0.2; } 50% { opacity:0.5; } }
+
+/* Body */
+.rb-card-body { flex: 1; }
+.rb-card-title {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #fff;
+    margin: 0 0 6px;
+    letter-spacing: -0.3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.rb-card-desc {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.45);
+    line-height: 1.5;
+    margin: 0 0 8px;
+}
+.rb-deleted-at {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.72rem;
+    color: rgba(255,255,255,0.3);
+}
+
+/* Divider */
+.rb-card-divider {
+    height: 1px;
+    border-radius: 1px;
+    margin: 0 -1.6rem;
+}
+
+/* Actions */
+.rb-card-actions {
+    display: flex;
+    gap: 0.75rem;
+}
+.rb-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px;
+    border-radius: 14px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s;
+    border: 1px solid transparent;
+}
+.rb-btn-restore {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+    border-color: rgba(16, 185, 129, 0.2);
+}
+.rb-btn-restore:hover {
+    background: #10b981;
+    color: #fff;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35);
+}
+.rb-btn-delete {
+    background: rgba(244, 63, 94, 0.1);
+    color: #f43f5e;
+    border-color: rgba(244, 63, 94, 0.2);
+}
+.rb-btn-delete:hover {
+    background: #f43f5e;
+    color: #fff;
+    box-shadow: 0 6px 20px rgba(244, 63, 94, 0.35);
+}
+
+/* ════════════════════════════════════════════════
+   EMPTY STATE
+   ════════════════════════════════════════════════ */
+.rb-empty {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+.rb-empty-icon {
+    width: 120px;
+    height: 120px;
+    border-radius: 32px;
+    background: rgba(244, 63, 94, 0.07);
+    border: 1px solid rgba(244, 63, 94, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(244, 63, 94, 0.4);
+    margin-bottom: 2rem;
+    box-shadow: 0 12px 40px rgba(244, 63, 94, 0.1);
+}
+.rb-empty-title {
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0 0 0.75rem;
+}
+.rb-empty-sub {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.3);
+    max-width: 400px;
+    line-height: 1.6;
+    margin: 0 0 1.5rem;
+}
+.rb-clear-filters {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px;
+    border-radius: 14px;
+    background: rgba(244, 63, 94, 0.1);
+    border: 1px solid rgba(244, 63, 94, 0.2);
+    color: #f43f5e;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s;
+}
+.rb-clear-filters:hover {
+    background: rgba(244, 63, 94, 0.18);
+    box-shadow: 0 4px 16px rgba(244, 63, 94, 0.2);
+}
+
+/* ════════════════════════════════════════════════
+   SKELETON
+   ════════════════════════════════════════════════ */
+.rb-skeleton {
+    height: 240px;
+    border-radius: 24px;
+    background: linear-gradient(
+        90deg,
+        rgba(255,255,255,0.025) 25%,
+        rgba(255,255,255,0.055) 50%,
+        rgba(255,255,255,0.025) 75%
+    );
+    background-size: 200% 100%;
+    animation: rb-shimmer 1.6s ease-in-out infinite;
+    border: 1px solid rgba(255,255,255,0.06);
+}
+@keyframes rb-shimmer {
+    0%   { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* ════════════════════════════════════════════════
+   MODAL
+   ════════════════════════════════════════════════ */
+.rb-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 2rem;
+}
+.rb-modal {
+    background: rgba(18, 18, 28, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 32px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 460px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 40px 80px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.05);
+}
+.rb-modal-glow {
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    filter: blur(40px);
+    pointer-events: none;
+}
+.rb-modal-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+.rb-modal-title {
+    font-size: 1.4rem;
+    font-weight: 900;
+    color: #fff;
+    margin: 0 0 0.75rem;
+}
+.rb-modal-sub {
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.6;
+    margin: 0 0 2rem;
+}
+.rb-modal-actions {
+    display: flex;
+    gap: 1rem;
+}
+.rb-modal-cancel {
+    flex: 1;
+    padding: 13px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.7);
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.25s;
+}
+.rb-modal-cancel:hover {
+    background: rgba(255,255,255,0.09);
+    color: #fff;
+}
+.rb-modal-confirm {
+    flex: 1;
+    padding: 13px;
+    border-radius: 14px;
+    border: none;
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.25s;
+}
+.rb-confirm-restore {
+    background: linear-gradient(135deg, #10b981, #059669);
+    box-shadow: 0 6px 20px rgba(16,185,129,0.35);
+}
+.rb-confirm-restore:hover { box-shadow: 0 8px 28px rgba(16,185,129,0.5); }
+.rb-confirm-delete {
+    background: linear-gradient(135deg, #f43f5e, #e11d48);
+    box-shadow: 0 6px 20px rgba(244,63,94,0.35);
+}
+.rb-confirm-delete:hover { box-shadow: 0 8px 28px rgba(244,63,94,0.5); }
+
+/* ════════════════════════════════════════════════
+   TOAST
+   ════════════════════════════════════════════════ */
+.rb-toast {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 22px;
+    border-radius: 16px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #fff;
+    z-index: 99999;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.4);
+    backdrop-filter: blur(12px);
+}
+.rb-toast-success { background: linear-gradient(135deg, rgba(16,185,129,0.9), rgba(5,150,105,0.9)); }
+.rb-toast-error   { background: linear-gradient(135deg, rgba(244,63,94,0.9), rgba(225,29,72,0.9)); }
+
+/* ════════════════════════════════════════════════
+   RESPONSIVE
+   ════════════════════════════════════════════════ */
+@media (max-width: 900px) {
+    .rb-header { flex-direction: column; align-items: flex-start; }
+    .rb-header-right { width: 100%; }
+    .rb-search { width: 100%; }
+    .rb-title { font-size: 1.8rem; }
+}
+@media (max-width: 600px) {
+    .rb-root { padding: 1.2rem; }
+    .rb-grid { grid-template-columns: 1fr; }
+    .rb-stats-row { display: none; }
+}
+
+/* ================================================================
+   RECYCLE BIN — LIGHT MODE OVERRIDES
+================================================================ */
+html[class*="-light-mode"] .rb-root { color: #0f172a !important; }
+html[class*="-light-mode"] .rb-header {
+    background: #ffffff !important;
+    border-color: rgba(15, 23, 42, 0.08) !important;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
+}
+html[class*="-light-mode"] .rb-title { color: #0f172a !important; background: none !important; -webkit-text-fill-color: initial !important; }
+html[class*="-light-mode"] .rb-subtitle { color: #475569 !important; }
+
+html[class*="-light-mode"] .rb-stat-chip {
+    background: #f8fafc !important;
+    border-color: rgba(15, 23, 42, 0.08) !important;
+}
+html[class*="-light-mode"] .rb-stat-value { color: #0f172a !important; }
+html[class*="-light-mode"] .rb-stat-label { color: #475569 !important; }
+
+html[class*="-light-mode"] .rb-search {
+    background: #f8fafc !important;
+    border-color: rgba(15, 23, 42, 0.12) !important;
+}
+html[class*="-light-mode"] .rb-search-input { color: #0f172a !important; }
+html[class*="-light-mode"] .rb-search-input::placeholder { color: #64748b !important; }
+html[class*="-light-mode"] .rb-search-icon { color: #64748b !important; }
+
+html[class*="-light-mode"] .rb-filter-btn {
+    background: #f8fafc !important;
+    border-color: rgba(15, 23, 42, 0.08) !important;
+    color: #475569 !important;
+}
+html[class*="-light-mode"] .rb-filter-btn:hover { background: #f1f5f9 !important; color: #0f172a !important; }
+
+html[class*="-light-mode"] .rb-card {
+    background: #ffffff !important;
+    border-color: rgba(15, 23, 42, 0.08) !important;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
+}
+html[class*="-light-mode"] .rb-card:hover {
+    border-color: rgba(244, 63, 94, 0.3) !important;
+    box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08) !important;
+}
+html[class*="-light-mode"] .rb-card-title { color: #0f172a !important; font-weight: 800 !important; }
+html[class*="-light-mode"] .rb-card-desc { color: #475569 !important; }
+html[class*="-light-mode"] .rb-deleted-at { color: #64748b !important; }
+html[class*="-light-mode"] .rb-empty-title { color: #0f172a !important; }
+html[class*="-light-mode"] .rb-empty-sub { color: #475569 !important; }

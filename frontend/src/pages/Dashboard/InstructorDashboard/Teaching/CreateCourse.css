@@ -1,0 +1,364 @@
+/* ================================================================
+   CreateCourse Premium CSS — 2026
+================================================================ */
+
+.cc-container {
+  height: calc(100vh - 150px);
+  min-height: 550px;
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  background: rgba(8,16,48,0.4);
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+  backdrop-filter: blur(20px);
+}
+
+/* ── Sidebar ── */
+.cc-sidebar {
+  background: rgba(255,255,255,0.015);
+  border-right: 1px solid rgba(255,255,255,0.06);
+  padding: 36px 30px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.cc-sb-title {
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: #fff;
+  margin: 0 0 8px;
+  letter-spacing: -0.5px;
+}
+
+.cc-sb-desc {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.45);
+  line-height: 1.6;
+  margin: 0 0 40px;
+}
+
+/* Step Indicators */
+.cc-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  flex: 1;
+}
+
+.cc-step {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Vertical Line connecting steps */
+.cc-step-line {
+  position: absolute;
+  top: 36px;
+  left: 17px;
+  bottom: -20px;
+  width: 2px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 2px;
+  transition: background 0.4s ease;
+}
+.cc-step-line.active {
+  background: var(--accent-instructor);
+  box-shadow: 0 0 10px rgba(99,102,241,0.5);
+}
+
+.cc-step-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 1;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+.cc-step-icon.pending {
+  background: rgba(255,255,255,0.04);
+  color: rgba(255,255,255,0.3);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.cc-step-icon.current {
+  background: rgba(99,102,241,0.15);
+  color: #818cf8;
+  border: 1px solid rgba(99,102,241,0.4);
+  box-shadow: 0 0 20px rgba(99,102,241,0.25);
+  transform: scale(1.08);
+}
+.cc-step-icon.completed {
+  background: var(--accent-instructor);
+  color: #fff;
+  border: 1px solid var(--accent-instructor);
+  box-shadow: 0 4px 15px rgba(99,102,241,0.4);
+}
+
+.cc-step-text { padding-top: 6px; }
+.cc-step-num {
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 4px;
+  transition: color 0.3s;
+}
+.cc-step-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  transition: color 0.3s;
+}
+
+/* Needs Help Box */
+.cc-help-box {
+  margin-top: auto;
+  padding: 20px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(99,102,241,0.08), rgba(99,102,241,0.02));
+  border: 1px solid rgba(99,102,241,0.15);
+}
+.cc-help-title {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #818cf8;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.cc-help-desc {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.6;
+}
+
+/* ── Main Form Area ── */
+.cc-main {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: transparent;
+  height: 100%;
+  overflow: hidden;
+}
+
+.cc-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 48px 12%;
+}
+
+.cc-step-header { margin-bottom: 40px; }
+.cc-step-header h3 {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #fff;
+  margin: 0 0 8px;
+  letter-spacing: -0.5px;
+}
+.cc-step-header p {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.45);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Dynamic Inputs Array */
+.cc-array-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.cc-array-item .dash-input { flex: 1; }
+.cc-array-remove {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(244,63,94,0.05);
+  border: 1px solid rgba(244,63,94,0.2);
+  color: #f43f5e;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+.cc-array-remove:hover {
+  background: rgba(244,63,94,0.15);
+  transform: scale(1.05);
+}
+
+.cc-array-add {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #818cf8;
+  background: rgba(99,102,241,0.08);
+  border: 1px dashed rgba(99,102,241,0.3);
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 4px;
+}
+.cc-array-add:hover {
+  background: rgba(99,102,241,0.15);
+  border-color: rgba(99,102,241,0.5);
+}
+
+/* Media Preview */
+.cc-media-wrap {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+.cc-media-preview {
+  width: 160px;
+  height: 90px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.02);
+  border: 1px dashed rgba(255,255,255,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.2);
+  flex-shrink: 0;
+  position: relative;
+}
+.cc-media-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 14px; /* Fix border radius inside container */
+}
+
+/* Completion Box */
+.cc-complete-box {
+  margin-top: 48px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(16,185,129,0.08), rgba(16,185,129,0.02));
+  border: 1px solid rgba(16,185,129,0.2);
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.cc-complete-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(16,185,129,0.2), rgba(16,185,129,0.05));
+  color: #10b981;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.cc-complete-text h4 {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #fff;
+}
+.cc-complete-text p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.5;
+}
+
+/* ── Footer Controls ── */
+.cc-footer {
+  padding: 24px 48px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  background: rgba(6,10,26,0.85);
+  backdrop-filter: blur(20px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cc-btn-back {
+  padding: 12px 24px !important;
+  font-size: 0.9rem !important;
+  color: rgba(255,255,255,0.6) !important;
+  border-color: rgba(255,255,255,0.15) !important;
+}
+.cc-btn-back:hover {
+  color: #fff !important;
+  border-color: rgba(255,255,255,0.3) !important;
+}
+
+.cc-btn-next {
+  padding: 12px 28px !important;
+  font-size: 0.95rem !important;
+  box-shadow: 0 8px 25px rgba(99,102,241,0.3) !important;
+}
+.cc-btn-save {
+  padding: 12px 28px !important;
+  font-size: 0.95rem !important;
+  background: linear-gradient(135deg, #10b981, #059669) !important;
+  box-shadow: 0 8px 25px rgba(16,185,129,0.3) !important;
+  border: none !important;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .cc-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+  .cc-sidebar {
+    padding: 24px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .cc-steps {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .cc-step-line { display: none; }
+  .cc-step-text { display: none; }
+  .cc-help-box { display: none; }
+  .cc-content { padding: 30px 6%; }
+  .cc-footer { padding: 20px; }
+  .cc-media-wrap { flex-direction: column; align-items: flex-start; }
+}
+
+/* ================================================================
+   CREATE COURSE — LIGHT MODE OVERRIDES
+================================================================ */
+html[class*="-light-mode"] .cc-container {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
+}
+html[class*="-light-mode"] .cc-sidebar {
+  background: #f8fafc !important;
+  border-right-color: rgba(15, 23, 42, 0.08) !important;
+}
+html[class*="-light-mode"] .cc-sb-title { color: #0f172a !important; font-weight: 900 !important; }
+html[class*="-light-mode"] .cc-sb-desc { color: #475569 !important; }
+html[class*="-light-mode"] .cc-step-title { color: #0f172a !important; }
+html[class*="-light-mode"] .cc-step-header h3 { color: #0f172a !important; font-weight: 900 !important; }
+html[class*="-light-mode"] .cc-step-header p { color: #475569 !important; }
+html[class*="-light-mode"] .cc-footer {
+  background: #ffffff !important;
+  border-top-color: rgba(15, 23, 42, 0.08) !important;
+}

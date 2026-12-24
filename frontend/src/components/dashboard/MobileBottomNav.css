@@ -1,0 +1,101 @@
+/* ================================================================
+   MOBILE BOTTOM NAVIGATION DOCK — Native App Experience (iOS & Android)
+================================================================ */
+
+.mobile-bottom-nav {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-bottom-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background: rgba(4, 9, 28, 0.85);
+    backdrop-filter: blur(24px) saturate(180%);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    z-index: 180;
+    padding: 0 8px;
+    padding-bottom: max(6px, env(safe-area-inset-bottom));
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.5);
+  }
+
+  .mb-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    flex: 1;
+    height: 100%;
+    color: rgba(255, 255, 255, 0.45);
+    text-decoration: none;
+    font-size: 0.65rem;
+    font-weight: 600;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px 0;
+  }
+
+  .mb-nav-item:hover,
+  .mb-nav-item--active {
+    color: #ffffff;
+  }
+
+  .mb-nav-icon-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 12px;
+    transition: all 0.25s ease;
+  }
+
+  .mb-nav-item--active .mb-nav-icon-wrapper {
+    background: rgba(var(--accent-rgb, 5, 99, 243), 0.18);
+    color: var(--accent-primary, #0563f3);
+    box-shadow: 0 0 16px rgba(var(--accent-rgb, 5, 99, 243), 0.3);
+    transform: translateY(-2px);
+  }
+
+  .mb-nav-indicator {
+    position: absolute;
+    top: 0;
+    width: 24px;
+    height: 3px;
+    border-radius: 0 0 4px 4px;
+    background: var(--accent-primary, #0563f3);
+    box-shadow: 0 2px 8px var(--accent-primary, #0563f3);
+  }
+
+  .mb-nav-badge {
+    position: absolute;
+    top: -2px;
+    right: -4px;
+    background: #f43f5e;
+    color: #fff;
+    font-size: 0.55rem;
+    font-weight: 800;
+    padding: 1px 4px;
+    border-radius: 6px;
+    min-width: 14px;
+    text-align: center;
+    border: 1.5px solid #04091c;
+  }
+
+  /* Safe padding for content container on mobile so bottom nav doesn't cover footer content */
+  .dashboard-content {
+    padding-bottom: 84px !important;
+  }
+}

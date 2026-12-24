@@ -1,0 +1,31 @@
+/* ================================================================
+   OFFLINE MODE BANNER TOAST
+================================================================ */
+
+.offline-mode-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 38px;
+  background: linear-gradient(90deg, #f59e0b, #f97316);
+  color: #000000;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 4px 20px rgba(245, 158, 11, 0.4);
+  animation: offlineSlideDown 0.3s ease-out;
+}
+
+@keyframes offlineSlideDown {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}

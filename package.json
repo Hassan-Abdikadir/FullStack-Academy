@@ -1,0 +1,18 @@
+{
+  "name": "digital-education-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k --raw \"npm run dev --prefix frontend\" \"npm run dev --prefix backend\"",
+    "start": "npm run dev",
+    "frontend": "npm run dev --prefix frontend",
+    "backend": "npm run dev --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}

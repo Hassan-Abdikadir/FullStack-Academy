@@ -1,0 +1,2047 @@
+{
+    "HTML & CSS Fundamentals - Introduction to the Web": {
+        "url": "https://youtube.com/watch?v=G3e-cpL7ofc",
+        "duration": 391,
+        "title": "HTML & CSS Full Course - Beginner to Pro"
+    },
+    "HTML & CSS Fundamentals - HTML5 Structure & Semantics": {
+        "url": "https://youtube.com/watch?v=cBKx_X6yuvY",
+        "duration": 2,
+        "title": "Basics of HTML! html tag! #html #html5 #htmltag #htmltags #css #css3 #frontend #shorts #shortvideo"
+    },
+    "HTML & CSS Fundamentals - Forms and Input Validation": {
+        "url": "https://youtube.com/watch?v=2O8pkybH6po",
+        "duration": 9,
+        "title": "Learn HTML forms in 8 minutes 📝"
+    },
+    "HTML & CSS Fundamentals - CSS Box Model & Selectors": {
+        "url": "https://youtube.com/watch?v=rIO5326FgPE",
+        "duration": 8,
+        "title": "Learn CSS Box Model In 8 Minutes"
+    },
+    "HTML & CSS Fundamentals - Typography and Colors": {
+        "url": "https://youtube.com/watch?v=cBKx_X6yuvY",
+        "duration": 2,
+        "title": "Basics of HTML! html tag! #html #html5 #htmltag #htmltags #css #css3 #frontend #shorts #shortvideo"
+    },
+    "HTML & CSS Fundamentals - Flexbox Layout Module": {
+        "url": "https://youtube.com/watch?v=phWxA89Dy94",
+        "duration": 8,
+        "title": "Learn Flexbox CSS in 8 minutes"
+    },
+    "HTML & CSS Fundamentals - CSS Grid Architecture": {
+        "url": "https://youtube.com/watch?v=EiNiSFIPIQE",
+        "duration": 14,
+        "title": "Learn CSS Grid - A 13 Minute Deep Dive"
+    },
+    "HTML & CSS Fundamentals - Responsive Web Design": {
+        "url": "https://youtube.com/watch?v=gAXbB_4BavE",
+        "duration": 2,
+        "title": "\"HTML Basics to Advanced: Mastering Junior & Senior Level Skills!\" #webdevelopment #css #html"
+    },
+    "HTML & CSS Fundamentals - CSS Transitions & Animations": {
+        "url": "https://youtube.com/watch?v=40YU73LZgic",
+        "duration": 6,
+        "title": "Master CSS Animations & Transitions in 6 Minutes!"
+    },
+    "HTML & CSS Fundamentals - Final Project: Portfolio Site": {
+        "url": "https://youtube.com/watch?v=sR-3QKoKs2k",
+        "duration": 2,
+        "title": "🚀 Portfolio Website | Responsive HTML, CSS & JS | MZCode01 #website #coding #shorts #css #html #js"
+    },
+    "JavaScript Programming - JavaScript Basics & Syntax": {
+        "url": "https://youtube.com/watch?v=W6NZfCO5SIk",
+        "duration": 48,
+        "title": "JavaScript Course for Beginners – Your First Step to Web Development"
+    },
+    "JavaScript Programming - Control Flow & Loops": {
+        "url": "https://youtube.com/watch?v=-VxB_96Q3Ps",
+        "duration": 5,
+        "title": "#21 What is JS Control flow? | JavaScript Full Tutorial"
+    },
+    "JavaScript Programming - Functions & Scope": {
+        "url": "https://youtube.com/watch?v=j1laALb8OVM",
+        "duration": 97,
+        "title": "JavaScript Functions Crash Course"
+    },
+    "JavaScript Programming - Arrays & Objects": {
+        "url": "https://youtube.com/watch?v=yQ1fz8LY354",
+        "duration": 8,
+        "title": "Learn JavaScript ARRAYS in 8 minutes! 🗃"
+    },
+    "JavaScript Programming - DOM Manipulation": {
+        "url": "https://youtube.com/watch?v=IWRS_AM2fiE",
+        "duration": 37,
+        "title": "Learn JavaScript DOM Manipulation – Tutorial for Beginners"
+    },
+    "JavaScript Programming - Event Handling": {
+        "url": "https://youtube.com/watch?v=hGbkWWHTGS4",
+        "duration": 9,
+        "title": "Learn JavaScript Episode #10: Event Handling"
+    },
+    "JavaScript Programming - Asynchronous JS & Promises": {
+        "url": "https://youtube.com/watch?v=670f71LTWpM",
+        "duration": 14,
+        "title": "Asynchronous JavaScript in ~10 Minutes - Callbacks, Promises, and Async/Await"
+    },
+    "JavaScript Programming - Async / Await & Fetch API": {
+        "url": "https://youtube.com/watch?v=9j1dZwFEJ-c",
+        "duration": 5,
+        "title": "JavaScript ASYNC/AWAIT is easy! ⏳"
+    },
+    "JavaScript Programming - ES6+ Modern Features": {
+        "url": "https://youtube.com/watch?v=NCwa_xi0Uuc",
+        "duration": 50,
+        "title": "ES6 Tutorial: Learn Modern JavaScript in 1 Hour"
+    },
+    "JavaScript Programming - Final Project: Weather Dashboard": {
+        "url": "https://youtube.com/watch?v=tWusquFg13o",
+        "duration": 2,
+        "title": "Weather Dashboard HTML CSS JS | API Integration Tutorial | Learn with Arshyan #webdev #javascript"
+    },
+    "React.js Development - Introduction to React & JSX": {
+        "url": "https://youtube.com/watch?v=wIyHSOugGGw",
+        "duration": 12,
+        "title": "Every React Concept Explained in 12 Minutes"
+    },
+    "React.js Development - React Components & Props": {
+        "url": "https://youtube.com/watch?v=wIyHSOugGGw",
+        "duration": 12,
+        "title": "Every React Concept Explained in 12 Minutes"
+    },
+    "React.js Development - State Management with useState": {
+        "url": "https://youtube.com/watch?v=V9i3cGD-mts",
+        "duration": 8,
+        "title": "Learn React Hooks: useState - Simply Explained!"
+    },
+    "React.js Development - Handling Side Effects (useEffect)": {
+        "url": "https://youtube.com/watch?v=YxkcMszKEYY",
+        "duration": 8,
+        "title": "Master React Hooks in easy way | useEffect"
+    },
+    "React.js Development - Forms & Controlled Components": {
+        "url": "https://youtube.com/watch?v=IkMND33x0qQ",
+        "duration": 9,
+        "title": "Full React Tutorial #27 - Controlled Inputs (forms)"
+    },
+    "React.js Development - Context API & Prop Drilling": {
+        "url": "https://youtube.com/watch?v=5k9xcv6B12A",
+        "duration": 4,
+        "title": "React Prop Drilling Explained! (+ Easy Fix with Context API) | Code With Me"
+    },
+    "React.js Development - React Router Navigation": {
+        "url": "https://youtube.com/watch?v=c02YoWR9gSY",
+        "duration": 8,
+        "title": "Master React Router in an easy way"
+    },
+    "React.js Development - State Management with Redux Toolkit": {
+        "url": "https://youtube.com/watch?v=5yEG6GhoJBs",
+        "duration": 37,
+        "title": "Redux - Complete Tutorial (with Redux Toolkit)"
+    },
+    "React.js Development - Custom Hooks & Performance": {
+        "url": "https://youtube.com/watch?v=I2Bgi0Qcdvc",
+        "duration": 13,
+        "title": "Custom Hooks in React (Design Patterns)"
+    },
+    "React.js Development - Final Project: E-commerce Store": {
+        "url": "https://youtube.com/watch?v=tEMrD9t85v4",
+        "duration": 70,
+        "title": "React Shopping Cart Ecommerce Beginner Website - Build & Deploy A React Beginner Project"
+    },
+    "Next.js 14 Framework - Next.js App Router Basics": {
+        "url": "https://youtube.com/watch?v=xnOwOBYaA3w",
+        "duration": 8,
+        "title": "Learn NextJS in 7 Minutes"
+    },
+    "Next.js 14 Framework - Server vs Client Components": {
+        "url": "https://youtube.com/watch?v=Qdkg_mrniLk",
+        "duration": 11,
+        "title": "When & Where to Add “use client” in React / Next.js (Client Components vs Server Components)"
+    },
+    "Next.js 14 Framework - Data Fetching Strategies": {
+        "url": "https://youtube.com/watch?v=V80DDwHVf2A",
+        "duration": 6,
+        "title": "🚀 Next.js 14 API Fetching Tutorial | Fetch Data Like a Pro!"
+    },
+    "Next.js 14 Framework - Dynamic Routes & Params": {
+        "url": "https://youtube.com/watch?v=TFsRd2Aw60Q",
+        "duration": 7,
+        "title": "Params & Queries with Next.js 14 — Course part 14"
+    },
+    "Next.js 14 Framework - Next.js Image & Font Optimization": {
+        "url": "https://youtube.com/watch?v=AGeUaqZfAsI",
+        "duration": 2,
+        "title": "#4 How to Add Fonts & Images in Next.js | Next.js 14 Tutorial 🚀"
+    },
+    "Next.js 14 Framework - Server Actions & Mutations": {
+        "url": "https://youtube.com/watch?v=g9Lu81MuNxE",
+        "duration": 60,
+        "title": "Master Next.js Server Actions for Data Mutations & Forms (2026 Guide)"
+    },
+    "Next.js 14 Framework - API Routes (Route Handlers)": {
+        "url": "https://youtube.com/watch?v=xirQ7AMyTM8",
+        "duration": 21,
+        "title": "Next.js Route Handlers | API Routes in Nextjs 13"
+    },
+    "Next.js 14 Framework - Middleware & Authentication": {
+        "url": "https://youtube.com/watch?v=xrvul-JrKFI",
+        "duration": 8,
+        "title": "Next.js 14 Tutorial - 44 - Middleware"
+    },
+    "Next.js 14 Framework - SEO & Metadata": {
+        "url": "https://youtube.com/watch?v=a2ovCcxXqNo",
+        "duration": 40,
+        "title": "Next.js 14 - SEO & Metadata Tutorial (Complete Guide)"
+    },
+    "Next.js 14 Framework - Final Project: Fullstack Blog": {
+        "url": "https://youtube.com/watch?v=xnOwOBYaA3w",
+        "duration": 8,
+        "title": "Learn NextJS in 7 Minutes"
+    },
+    "TypeScript for Frontend Developers - Why TypeScript?": {
+        "url": "https://youtube.com/watch?v=d56mG7DezGs",
+        "duration": 64,
+        "title": "TypeScript Tutorial for Beginners"
+    },
+    "TypeScript for Frontend Developers - Basic Types & Enums": {
+        "url": "https://youtube.com/watch?v=d56mG7DezGs",
+        "duration": 64,
+        "title": "TypeScript Tutorial for Beginners"
+    },
+    "TypeScript for Frontend Developers - Interfaces & Type Aliases": {
+        "url": "https://youtube.com/watch?v=iTYHhtDEVbw",
+        "duration": 17,
+        "title": "Master TypeScript Type Aliases vs. Interfaces: Essential Tips for Beginners | TypeScript Tips"
+    },
+    "TypeScript for Frontend Developers - Functions & Generics": {
+        "url": "https://youtube.com/watch?v=EcCTIExsqmI",
+        "duration": 13,
+        "title": "Learn TypeScript Generics In 13 Minutes"
+    },
+    "TypeScript for Frontend Developers - Union & Intersection Types": {
+        "url": "https://youtube.com/watch?v=ozUaIWSFGX0",
+        "duration": 7,
+        "title": "Advanced TypeScript | Union and Intersection Types"
+    },
+    "TypeScript for Frontend Developers - Utility Types": {
+        "url": "https://youtube.com/watch?v=BhNSauna0eo",
+        "duration": 22,
+        "title": "You are a Junior Dev if You Don’t Know These 18 TypeScript Utility Types"
+    },
+    "TypeScript for Frontend Developers - TypeScript with React Components": {
+        "url": "https://youtube.com/watch?v=ydkQlJhodio",
+        "duration": 7,
+        "title": "How to use TypeScript with React... But should you?"
+    },
+    "TypeScript for Frontend Developers - Typing Context & Redux": {
+        "url": "https://youtube.com/watch?v=d56mG7DezGs",
+        "duration": 64,
+        "title": "TypeScript Tutorial for Beginners"
+    },
+    "TypeScript for Frontend Developers - Advanced TS Configurations": {
+        "url": "https://youtube.com/watch?v=30LWjhZzg50",
+        "duration": 286,
+        "title": "Learn TypeScript – Full Tutorial"
+    },
+    "TypeScript for Frontend Developers - Final Project: Task Manager": {
+        "url": "https://youtube.com/watch?v=jBmrduvKl5w",
+        "duration": 29,
+        "title": "How To Build Your First TypeScript Project - TODO List Application"
+    },
+    "Tailwind CSS Mastery - Utility-First CSS Concept": {
+        "url": "https://youtube.com/watch?v=6biMWgD6_JY",
+        "duration": 54,
+        "title": "Tailwind CSS v4 Full Course 2025 | Master Tailwind in One Hour"
+    },
+    "Tailwind CSS Mastery - Typography & Colors": {
+        "url": "https://youtube.com/watch?v=6biMWgD6_JY",
+        "duration": 54,
+        "title": "Tailwind CSS v4 Full Course 2025 | Master Tailwind in One Hour"
+    },
+    "Tailwind CSS Mastery - Spacing, Sizing & Layouts": {
+        "url": "https://youtube.com/watch?v=6biMWgD6_JY",
+        "duration": 54,
+        "title": "Tailwind CSS v4 Full Course 2025 | Master Tailwind in One Hour"
+    },
+    "Tailwind CSS Mastery - Flexbox & Grid with Tailwind": {
+        "url": "https://youtube.com/watch?v=53kRTGGDYd8",
+        "duration": 8,
+        "title": "Learn Flexbox in 8 Minutes | Tailwind CSS"
+    },
+    "Tailwind CSS Mastery - Responsive Design (Mobile-First)": {
+        "url": "https://youtube.com/watch?v=W5EXDOV4oZM",
+        "duration": 23,
+        "title": "How to Create Responsive Websites (TailwindCSS)"
+    },
+    "Tailwind CSS Mastery - Hover, Focus & States": {
+        "url": "https://youtube.com/watch?v=5_BPDve5-3M",
+        "duration": 7,
+        "title": "04: Hover, Focus and Other States – Tailwind CSS v2.0: From Zero to Production"
+    },
+    "Tailwind CSS Mastery - Dark Mode Implementation": {
+        "url": "https://youtube.com/watch?v=vIBKSmWAdIA",
+        "duration": 4,
+        "title": "The Best Way to Handle Dark Mode with TailwindCSS"
+    },
+    "Tailwind CSS Mastery - Customizing tailwind.config.js": {
+        "url": "https://youtube.com/watch?v=6biMWgD6_JY",
+        "duration": 54,
+        "title": "Tailwind CSS v4 Full Course 2025 | Master Tailwind in One Hour"
+    },
+    "Tailwind CSS Mastery - Animations & Transitions": {
+        "url": "https://youtube.com/watch?v=z9sHOXheE_M",
+        "duration": 13,
+        "title": "Hover, Transitions, Animations & Transformations | Tailwind CSS Tutorial | Learn Tailwind 2 CSS"
+    },
+    "Tailwind CSS Mastery - Final Project: SaaS Dashboard UI": {
+        "url": "https://youtube.com/watch?v=6biMWgD6_JY",
+        "duration": 54,
+        "title": "Tailwind CSS v4 Full Course 2025 | Master Tailwind in One Hour"
+    },
+    "Vue.js 3 & Composition API - Introduction to Vue 3": {
+        "url": "https://youtube.com/watch?v=bwItFdPt-6M",
+        "duration": 24,
+        "title": "Vue 3 Composition API Introduction [FULL TUTORIAL]"
+    },
+    "Vue.js 3 & Composition API - The Composition API (setup)": {
+        "url": "https://youtube.com/watch?v=bwItFdPt-6M",
+        "duration": 24,
+        "title": "Vue 3 Composition API Introduction [FULL TUTORIAL]"
+    },
+    "Vue.js 3 & Composition API - Computed Properties & Watchers": {
+        "url": "https://youtube.com/watch?v=auWgiWH1D1U",
+        "duration": 14,
+        "title": "Vue 3 Composition API Tutorial #3 - Methods, Computed & Watch"
+    },
+    "Vue.js 3 & Composition API - Component Props & Emits": {
+        "url": "https://youtube.com/watch?v=OAeq7vRkwJE",
+        "duration": 12,
+        "title": "Props and Emit Events in Vue.js version 3 composition API."
+    },
+    "Vue.js 3 & Composition API - Lifecycle Hooks": {
+        "url": "https://youtube.com/watch?v=xefB0ndqK0Y",
+        "duration": 4,
+        "title": "Vue 3 Lifecycle Hooks Simplified"
+    },
+    "Vue.js 3 & Composition API - Vue Router 4": {
+        "url": "https://youtube.com/watch?v=FQ13Hr9uy00",
+        "duration": 272,
+        "title": "Vue 3 composition api Vue Router Pinia подробный базовый курс в одном видео. REST API для vue"
+    },
+    "Vue.js 3 & Composition API - State Management with Pinia": {
+        "url": "https://youtube.com/watch?v=LfWpPRId5N0",
+        "duration": 4,
+        "title": "Pinia Simplified"
+    },
+    "Vue.js 3 & Composition API - Form Handling & V-Model": {
+        "url": "https://youtube.com/watch?v=ZzmGhQequsM",
+        "duration": 8,
+        "title": "V-Model in Vue Simplified"
+    },
+    "Vue.js 3 & Composition API - Vue Transitions & Animations": {
+        "url": "https://youtube.com/watch?v=bwItFdPt-6M",
+        "duration": 24,
+        "title": "Vue 3 Composition API Introduction [FULL TUTORIAL]"
+    },
+    "Vue.js 3 & Composition API - Final Project: Recipe App": {
+        "url": "https://youtube.com/watch?v=hNPwdOZ3qFU",
+        "duration": 69,
+        "title": "Vue 3 & Composition API - Full Project"
+    },
+    "Web Accessibility (a11y) - What is Web Accessibility?": {
+        "url": "https://youtube.com/watch?v=e2nkq3h1P68",
+        "duration": 93,
+        "title": "Learn Accessibility - Full a11y Tutorial"
+    },
+    "Web Accessibility (a11y) - Semantic HTML": {
+        "url": "https://youtube.com/watch?v=4AjCRUuvwbI",
+        "duration": 8,
+        "title": "Web Accessibility: What Is Semantic HTML?"
+    },
+    "Web Accessibility (a11y) - Keyboard Navigation": {
+        "url": "https://youtube.com/watch?v=VyWRmepESoQ",
+        "duration": 24,
+        "title": "Web Accessibility Tutorial (A11y) - Keyboard Navigation, Aria Tags, Contrast, Semantics and more!"
+    },
+    "Web Accessibility (a11y) - Color Contrast & Vision": {
+        "url": "https://youtube.com/watch?v=e2nkq3h1P68",
+        "duration": 93,
+        "title": "Learn Accessibility - Full a11y Tutorial"
+    },
+    "Web Accessibility (a11y) - ARIA Roles & Attributes": {
+        "url": "https://youtube.com/watch?v=JP2VkfYF5HU",
+        "duration": 5,
+        "title": "Why you should start using ARIA Attributes in HTML"
+    },
+    "Web Accessibility (a11y) - Accessible Forms": {
+        "url": "https://youtube.com/watch?v=e2nkq3h1P68",
+        "duration": 93,
+        "title": "Learn Accessibility - Full a11y Tutorial"
+    },
+    "Web Accessibility (a11y) - Accessible Images & Media": {
+        "url": "https://youtube.com/watch?v=e2nkq3h1P68",
+        "duration": 93,
+        "title": "Learn Accessibility - Full a11y Tutorial"
+    },
+    "Web Accessibility (a11y) - Complex Components (Modals/Tabs)": {
+        "url": "https://youtube.com/watch?v=VyWRmepESoQ",
+        "duration": 24,
+        "title": "Web Accessibility Tutorial (A11y) - Keyboard Navigation, Aria Tags, Contrast, Semantics and more!"
+    },
+    "Web Accessibility (a11y) - Automated Testing Tools": {
+        "url": "https://youtube.com/watch?v=UiCln_r-CsY",
+        "duration": 18,
+        "title": "Accessibility Testing Tutorial - QA Engineer"
+    },
+    "Web Accessibility (a11y) - Final Project: Accessibility Audit": {
+        "url": "https://youtube.com/watch?v=MrJc6MhX1wM",
+        "duration": 51,
+        "title": "Making Accessibility Audits Easy: Tips and Tricks For Auditing"
+    },
+    "Svelte & SvelteKit - The Svelte Compiler": {
+        "url": "https://youtube.com/watch?v=9OlLxkaeVvw",
+        "duration": 7,
+        "title": "SvelteKit Crash Course Tutorial #1 - What is SvelteKit?"
+    },
+    "Svelte & SvelteKit - Reactivity & State": {
+        "url": "https://youtube.com/watch?v=nKJbOf4mqeE",
+        "duration": 4,
+        "title": "Svelte 5 - Global $state (convert stores to $state runes)"
+    },
+    "Svelte & SvelteKit - Props, Logic & Loops": {
+        "url": "https://youtube.com/watch?v=NVCv7vJ3a28",
+        "duration": 10,
+        "title": "How to Use Props in Svelte"
+    },
+    "Svelte & SvelteKit - Events & Bindings": {
+        "url": "https://youtube.com/watch?v=9OlLxkaeVvw",
+        "duration": 7,
+        "title": "SvelteKit Crash Course Tutorial #1 - What is SvelteKit?"
+    },
+    "Svelte & SvelteKit - Lifecycle & Stores": {
+        "url": "https://youtube.com/watch?v=L3uBfL-4dDM",
+        "duration": 33,
+        "title": "How Svelte Stores Make State Management Easy"
+    },
+    "Svelte & SvelteKit - Introduction to SvelteKit": {
+        "url": "https://youtube.com/watch?v=9OlLxkaeVvw",
+        "duration": 7,
+        "title": "SvelteKit Crash Course Tutorial #1 - What is SvelteKit?"
+    },
+    "Svelte & SvelteKit - Loading Data in SvelteKit": {
+        "url": "https://youtube.com/watch?v=wARPLDrnuzg",
+        "duration": 3,
+        "title": "Sveltekit Tutorial | Load function and data in Sveltekit"
+    },
+    "Svelte & SvelteKit - Form Actions": {
+        "url": "https://youtube.com/watch?v=ZXWGRzg5IWE",
+        "duration": 6,
+        "title": "SvelteKit Tutorial - 49 - Named Form Actions"
+    },
+    "Svelte & SvelteKit - Transitions & Motion": {
+        "url": "https://youtube.com/watch?v=weOCWOD2UIo",
+        "duration": 2,
+        "title": "💨 One Line Page Transitions in SvelteKit 🤯"
+    },
+    "Svelte & SvelteKit - Final Project: Realtime Chat App": {
+        "url": "https://youtube.com/watch?v=Ozr3wtfPH5w",
+        "duration": 7,
+        "title": "Svelte Realtime chat with tailwindcss and firebase - Mentor CV Updates"
+    },
+    "Frontend Performance Engineering - Core Web Vitals Explained": {
+        "url": "https://youtube.com/watch?v=0fONene3OIA",
+        "duration": 7,
+        "title": "The ultimate guide to web performance"
+    },
+    "Frontend Performance Engineering - Analyzing Performance": {
+        "url": "https://youtube.com/watch?v=0fONene3OIA",
+        "duration": 7,
+        "title": "The ultimate guide to web performance"
+    },
+    "Frontend Performance Engineering - Critical Rendering Path": {
+        "url": "https://youtube.com/watch?v=UjLwCJSOvpk",
+        "duration": 43,
+        "title": "Web Performance: Budgeting for the Critical Rendering Path - JavaScript Marathon"
+    },
+    "Frontend Performance Engineering - Asset Optimization": {
+        "url": "https://youtube.com/watch?v=0fONene3OIA",
+        "duration": 7,
+        "title": "The ultimate guide to web performance"
+    },
+    "Frontend Performance Engineering - Code Splitting & Lazy Loading": {
+        "url": "https://youtube.com/watch?v=trYfDFel8e8",
+        "duration": 7,
+        "title": "Code Splitting and Lazy Loading | React JS Advanced Concepts"
+    },
+    "Frontend Performance Engineering - Caching Strategies": {
+        "url": "https://youtube.com/watch?v=2zIFUqTx_TU",
+        "duration": 9,
+        "title": "5 Caching Strategies | System Design Interview | Cache Aside, Read through, Write through | Patterns"
+    },
+    "Frontend Performance Engineering - Web Workers": {
+        "url": "https://youtube.com/watch?v=fh2rKs7eupg",
+        "duration": 23,
+        "title": "Web Workers in Action - Performance Boost for Web Applications (2023)"
+    },
+    "Frontend Performance Engineering - Optimizing Web Fonts": {
+        "url": "https://youtube.com/watch?v=0fONene3OIA",
+        "duration": 7,
+        "title": "The ultimate guide to web performance"
+    },
+    "Frontend Performance Engineering - Rendering Patterns": {
+        "url": "https://youtube.com/watch?v=Dkx5ydvtpCA",
+        "duration": 7,
+        "title": "10 Rendering Patterns for Web Apps"
+    },
+    "Frontend Performance Engineering - Final Project: Performance Refactor": {
+        "url": "https://youtube.com/watch?v=KUdqbIHn8Ic",
+        "duration": 69,
+        "title": "Frontend System Design:  The 2025 Web Performance Roadmap"
+    },
+    "Node.js & Express Mastery - Node.js Architecture": {
+        "url": "https://youtube.com/watch?v=H9M02of22z4",
+        "duration": 103,
+        "title": "Learn Node.js & Express with Project in 2 Hours"
+    },
+    "Node.js & Express Mastery - Express.js Fundamentals": {
+        "url": "https://youtube.com/watch?v=SccSCuHhOw0",
+        "duration": 36,
+        "title": "Learn Express JS In 35 Minutes"
+    },
+    "Node.js & Express Mastery - Middlewares in Express": {
+        "url": "https://youtube.com/watch?v=lY6icfhap2o",
+        "duration": 15,
+        "title": "Learn Express Middleware In 14 Minutes"
+    },
+    "Node.js & Express Mastery - REST API Design": {
+        "url": "https://youtube.com/watch?v=-MTSQjw5DrM",
+        "duration": 11,
+        "title": "RESTful APIs in 100 Seconds // Build an API from Scratch with Node.js Express"
+    },
+    "Node.js & Express Mastery - Database Integration (MongoDB)": {
+        "url": "https://youtube.com/watch?v=aRVLwC5NCAI",
+        "duration": 24,
+        "title": "#73 Importing development data | Using MongoDB with Express| A Complete NODE JS Course"
+    },
+    "Node.js & Express Mastery - Authentication with JWT": {
+        "url": "https://youtube.com/watch?v=dX_LteE0NFM",
+        "duration": 10,
+        "title": "Learn JWT in 10 Minutes with Express, Node, and Cookie Parser"
+    },
+    "Node.js & Express Mastery - File Uploads": {
+        "url": "https://youtube.com/watch?v=i8yxx6V9UdM",
+        "duration": 7,
+        "title": "How to Upload Files in Node.js Using Express and Multer"
+    },
+    "Node.js & Express Mastery - Data Validation & Sanitization": {
+        "url": "https://youtube.com/watch?v=MIJt9H69QVc",
+        "duration": 666,
+        "title": "Node JS Full Course 2024 | Complete Backend Development Course | Part 1"
+    },
+    "Node.js & Express Mastery - Security Best Practices": {
+        "url": "https://youtube.com/watch?v=DYme1m4RiwI",
+        "duration": 12,
+        "title": "Node.js Security Best Practices: JWT blacklisting, rate limiting, schema validation"
+    },
+    "Node.js & Express Mastery - Final Project: Job Board API": {
+        "url": "https://youtube.com/watch?v=qwfE7fSVaZM",
+        "duration": 600,
+        "title": "Node.js / Express Course - Build 4 Projects"
+    },
+    "Python Backend Development - Python Refresher": {
+        "url": "https://youtube.com/watch?v=K5KVEU3aaeQ",
+        "duration": 122,
+        "title": "Python Full Course for Beginners"
+    },
+    "Python Backend Development - Introduction to Flask": {
+        "url": "https://youtube.com/watch?v=AgVqsmz-ZW4",
+        "duration": 2,
+        "title": "A brief Introduction to Flask (Python Web Framework)"
+    },
+    "Python Backend Development - Introduction to FastAPI": {
+        "url": "https://youtube.com/watch?v=iWS9ogMPOI0",
+        "duration": 15,
+        "title": "Python FastAPI Tutorial: Build a REST API in 15 Minutes"
+    },
+    "Python Backend Development - SQLAlchemy ORM": {
+        "url": "https://youtube.com/watch?v=aAy-B6KPld8",
+        "duration": 17,
+        "title": "SQLAlchemy: The BEST SQL Database Library in Python"
+    },
+    "Python Backend Development - Pydantic Models": {
+        "url": "https://youtube.com/watch?v=XIdQ6gO3Anc",
+        "duration": 11,
+        "title": "Pydantic Tutorial • Solving Python's Biggest Problem"
+    },
+    "Python Backend Development - Authentication in Python APIs": {
+        "url": "https://youtube.com/watch?v=JVQNywo4AbU",
+        "duration": 9,
+        "title": "Request API data using Python in 8 minutes! ↩️"
+    },
+    "Python Backend Development - Background Tasks": {
+        "url": "https://youtube.com/watch?v=12eNGDjXY7s",
+        "duration": 16,
+        "title": "Background job processing using Python, FastAPI and Redis Queue | Python | Message Queue"
+    },
+    "Python Backend Development - Testing Python Backends": {
+        "url": "https://youtube.com/watch?v=rHux0gMZ3Eg",
+        "duration": 63,
+        "title": "Django Tutorial for Beginners – Build Powerful Backends"
+    },
+    "Python Backend Development - Dockerizing Python Apps": {
+        "url": "https://youtube.com/watch?v=KUECJHlV1LE",
+        "duration": 10,
+        "title": "How to “Dockerize” Your Python Applications | How To Build And Run A Python App In Docker Container"
+    },
+    "Python Backend Development - Final Project: Social Media API": {
+        "url": "https://youtube.com/watch?v=aSdVU9-SxH4",
+        "duration": 30,
+        "title": "How to Create a FastAPI & React Project - Python Backend + React Frontend"
+    },
+    "Django REST Framework - Django Fundamentals": {
+        "url": "https://youtube.com/watch?v=cJveiktaOSQ",
+        "duration": 10,
+        "title": "Django REST Framework Oversimplified"
+    },
+    "Django REST Framework - DRF Basics & Serialization": {
+        "url": "https://youtube.com/watch?v=TmsD8QExZ84",
+        "duration": 23,
+        "title": "Django Rest Framework | Serializers & CRUD"
+    },
+    "Django REST Framework - Class-Based Views & ViewSets": {
+        "url": "https://youtube.com/watch?v=4MrB4IvW6Ow",
+        "duration": 15,
+        "title": "Viewsets & Routers in Django REST Framework"
+    },
+    "Django REST Framework - Routers & Endpoints": {
+        "url": "https://youtube.com/watch?v=4MrB4IvW6Ow",
+        "duration": 15,
+        "title": "Viewsets & Routers in Django REST Framework"
+    },
+    "Django REST Framework - Permissions & Authentication": {
+        "url": "https://youtube.com/watch?v=rx5IV_4Iuog",
+        "duration": 19,
+        "title": "Django REST Framework - Permissions and Testing Permissions"
+    },
+    "Django REST Framework - Filtering, Searching & Pagination": {
+        "url": "https://youtube.com/watch?v=Mn6gIEM33uU",
+        "duration": 9,
+        "title": "Filtering, Searching, Ordering in Django Rest Framework Part 2  - TechSunami"
+    },
+    "Django REST Framework - Nested Serializers": {
+        "url": "https://youtube.com/watch?v=KfSYadIFHgY",
+        "duration": 29,
+        "title": "Django REST Framework- Nested Serializers, SerializerMethodField and Serializer Relations"
+    },
+    "Django REST Framework - Django Signals & Overrides": {
+        "url": "https://youtube.com/watch?v=eOVV4mWXfu4",
+        "duration": 10,
+        "title": "Understanding Signals in Django"
+    },
+    "Django REST Framework - Performance Optimization": {
+        "url": "https://youtube.com/watch?v=cJveiktaOSQ",
+        "duration": 10,
+        "title": "Django REST Framework Oversimplified"
+    },
+    "Django REST Framework - Final Project: E-Learning Backend": {
+        "url": "https://youtube.com/watch?v=cJveiktaOSQ",
+        "duration": 10,
+        "title": "Django REST Framework Oversimplified"
+    },
+    "Java Spring Boot - Spring Framework Basics": {
+        "url": "https://youtube.com/watch?v=LSEYdU8Dp9Y",
+        "duration": 5,
+        "title": "What is Spring-Boot Framework? (explained from scratch)"
+    },
+    "Java Spring Boot - Spring Boot Auto-Configuration": {
+        "url": "https://youtube.com/watch?v=6u6PJXTb1cQ",
+        "duration": 45,
+        "title": "How Spring Boot Auto Configuration Works with Spring's @EnableAutoConfiguration Annotations"
+    },
+    "Java Spring Boot - Building REST Controllers": {
+        "url": "https://youtube.com/watch?v=D44si7o4ndg",
+        "duration": 8,
+        "title": "Controller-Service-Repository: Simplifying Java Spring Boot"
+    },
+    "Java Spring Boot - Spring Data JPA & Hibernate": {
+        "url": "https://youtube.com/watch?v=mcl_nibV39s",
+        "duration": 307,
+        "title": "The ULTIMATE Guide for Spring Data JPA & Hibernate | 5 Hours Tutorial"
+    },
+    "Java Spring Boot - Exception Handling": {
+        "url": "https://youtube.com/watch?v=IdHHwZg3v58",
+        "duration": 28,
+        "title": "Master Exception Handling in Spring Boot: @ExceptionHandler & @ControllerAdvice Explained"
+    },
+    "Java Spring Boot - Spring Security 6": {
+        "url": "https://youtube.com/watch?v=2tf0UY6gV3Y",
+        "duration": 14,
+        "title": "#29 Spring Security 6 | Getting Started"
+    },
+    "Java Spring Boot - Service Layer & Business Logic": {
+        "url": "https://youtube.com/watch?v=SokKP5HKNdc",
+        "duration": 10,
+        "title": "Spring Boot Define Service Layer"
+    },
+    "Java Spring Boot - Testing Spring Boot Apps": {
+        "url": "https://youtube.com/watch?v=XVFqOFKGeGM",
+        "duration": 31,
+        "title": "Unit Testing in Spring Boot with JUnit 5 and Mockito | Part 1"
+    },
+    "Java Spring Boot - Actuator & Monitoring": {
+        "url": "https://youtube.com/watch?v=0UkMVPRrwzk",
+        "duration": 17,
+        "title": "Mastering Spring Boot Actuator: Monitoring & Managing Your Application"
+    },
+    "Java Spring Boot - Final Project: Banking System API": {
+        "url": "https://youtube.com/watch?v=Mp7qndf3xjg",
+        "duration": 65,
+        "title": "Banking Application | SpringBoot REST API CRUD Operations using Spring Data JPA  #springboottutorial"
+    },
+    "ASP.NET Core & C# - C# Advanced Features": {
+        "url": "https://youtube.com/watch?v=J0FhV3dM80o",
+        "duration": 10,
+        "title": "Every single feature of C# in 10 minutes"
+    },
+    "ASP.NET Core & C# - ASP.NET Core Architecture": {
+        "url": "https://youtube.com/watch?v=AhAxLiGC7Pc",
+        "duration": 223,
+        "title": "ASP.NET Core Full Course For Beginners (.NET 8)"
+    },
+    "ASP.NET Core & C# - Controllers & Routing": {
+        "url": "https://youtube.com/watch?v=M1pvp2NvO1g",
+        "duration": 6,
+        "title": "Routing in ASP.NET Core MVC (Beginners Guide)"
+    },
+    "ASP.NET Core & C# - Entity Framework Core": {
+        "url": "https://youtube.com/watch?v=RWXKysImabs",
+        "duration": 133,
+        "title": "ASP.NET Core MVC Course for Beginners (.NET 9)"
+    },
+    "ASP.NET Core & C# - DTOs & AutoMapper": {
+        "url": "https://youtube.com/watch?v=Ijw0Q5EOqmE",
+        "duration": 13,
+        "title": "Mapping C# data with AutoMapper - Complete tutorial for beginners"
+    },
+    "ASP.NET Core & C# - Identity & JWT Auth": {
+        "url": "https://youtube.com/watch?v=6EEltKS8AwA",
+        "duration": 74,
+        "title": "JWT Authentication with .NET 9 🚀 Full Course with Roles, JSON Web Tokens & Refresh Tokens"
+    },
+    "ASP.NET Core & C# - Validation & Error Handling": {
+        "url": "https://youtube.com/watch?v=Cy53ENszjWo",
+        "duration": 28,
+        "title": "ERROR HANDLING In ASP NET Core | Getting Started With ASP.NET Core Series"
+    },
+    "ASP.NET Core & C# - SignalR Real-time Comm": {
+        "url": "https://youtube.com/watch?v=zbboxGM11LQ",
+        "duration": 4,
+        "title": "Real-time web application - ASP.NET SignalR"
+    },
+    "ASP.NET Core & C# - Minimal APIs": {
+        "url": "https://youtube.com/watch?v=rkMGZg5-ksI",
+        "duration": 9,
+        "title": "MINIMAL API Development in ASP.NET Core is a GAMECHANGER"
+    },
+    "ASP.NET Core & C# - Final Project: Inventory Management": {
+        "url": "https://youtube.com/watch?v=dwAD-zMPkdI",
+        "duration": 14,
+        "title": "Asset Management System with Barcode | ASP.NET Core | EF Core | MSSQL | C# | MySQL | PostgreSQL"
+    },
+    "PHP Laravel Development - Laravel Routing & Controllers": {
+        "url": "https://youtube.com/watch?v=sLFNVXY0APk",
+        "duration": 14,
+        "title": "Laravel From Scratch [Part 3] - Basic Routing & Controllers"
+    },
+    "PHP Laravel Development - Blade Templating Engine": {
+        "url": "https://youtube.com/watch?v=3UhgEsLxmG8",
+        "duration": 14,
+        "title": "Blade templates & Layouts | Laravel 10 Tutorial #7"
+    },
+    "PHP Laravel Development - Eloquent ORM Fundamentals": {
+        "url": "https://youtube.com/watch?v=TdEZcP1JTf8",
+        "duration": 10,
+        "title": "Laravel Models - The Basics You Must Know (Eloquent & Query Builder in 10 Minutes)"
+    },
+    "PHP Laravel Development - Eloquent Relationships": {
+        "url": "https://youtube.com/watch?v=SeQ-HKsGJ_k",
+        "duration": 106,
+        "title": "Laravel  Eloquent Relationships Full Tutorial"
+    },
+    "PHP Laravel Development - Form Validation & Requests": {
+        "url": "https://youtube.com/watch?v=Gn9nW8imz0M",
+        "duration": 5,
+        "title": "Form Validation In Laravel | Laravel + Vue Tutorial @knowledgethrusters"
+    },
+    "PHP Laravel Development - Authentication with Breeze/Sanctum": {
+        "url": "https://youtube.com/watch?v=LmMJB3STuU4",
+        "duration": 19,
+        "title": "Laravel 11 API CRUD app with Authentication using Laravel Sanctum course 2024 | Part 1/2"
+    },
+    "PHP Laravel Development - Queues & Background Jobs": {
+        "url": "https://youtube.com/watch?v=D5tr7r2_i7E",
+        "duration": 12,
+        "title": "Queues in Laravel: Main Things You Need to Know (Two Examples)"
+    },
+    "PHP Laravel Development - Events & Listeners": {
+        "url": "https://youtube.com/watch?v=_8Rrq_RtaB0",
+        "duration": 8,
+        "title": "Let's talk about Events and Listeners"
+    },
+    "PHP Laravel Development - Testing in Laravel": {
+        "url": "https://youtube.com/watch?v=BxRLLEHENsE",
+        "duration": 22,
+        "title": "I'm new to testing in Laravel (Watch me learn)"
+    },
+    "PHP Laravel Development - Final Project: Multi-vendor Marketplace": {
+        "url": "https://youtube.com/watch?v=7yjFAHsJcWE",
+        "duration": 14,
+        "title": "Laravel Multi Vendor Marketplace Extension"
+    },
+    "Go (Golang) for Web Services - Go Language Crash Course": {
+        "url": "https://youtube.com/watch?v=SqrbIlUwR0U",
+        "duration": 99,
+        "title": "Go / Golang Crash Course"
+    },
+    "Go (Golang) for Web Services - The 'net/http' Standard Library": {
+        "url": "https://youtube.com/watch?v=H7tbjKFSg58",
+        "duration": 14,
+        "title": "The standard library now has all you need for advanced routing in Go."
+    },
+    "Go (Golang) for Web Services - Working with JSON": {
+        "url": "https://youtube.com/watch?v=WXfC4nWUI8k",
+        "duration": 95,
+        "title": "Go programming: intro to JSON, REST, net/http"
+    },
+    "Go (Golang) for Web Services - Database Access (database/sql)": {
+        "url": "https://youtube.com/watch?v=sWIyOCL2tI8",
+        "duration": 10,
+        "title": "Introduction to Databases - Golang Web with MySQL"
+    },
+    "Go (Golang) for Web Services - Go ORMs (GORM vs sqlx)": {
+        "url": "https://youtube.com/watch?v=VX6KzpjaPp8",
+        "duration": 28,
+        "title": "SQLc is the perfect tool for those who don't like ORMs"
+    },
+    "Go (Golang) for Web Services - Concurrency in Go": {
+        "url": "https://youtube.com/watch?v=yNOe3STbtGE",
+        "duration": 18,
+        "title": "Concurrency in Go is SO EASY! - Go / Golang Concurrency Tutorial"
+    },
+    "Go (Golang) for Web Services - Context Package": {
+        "url": "https://youtube.com/watch?v=BkzgYfygDy8",
+        "duration": 8,
+        "title": "Golang Context Package: It's More Than You Think!"
+    },
+    "Go (Golang) for Web Services - Testing & Benchmarking": {
+        "url": "https://youtube.com/watch?v=NV_mjb7eSlI",
+        "duration": 15,
+        "title": "Go Performance Optimization: Complete Profiling & Benchmarking Tutorial for Beginners"
+    },
+    "Go (Golang) for Web Services - Final Project: High-Traffic URL Shortener": {
+        "url": "https://youtube.com/watch?v=XBm4umksofg",
+        "duration": 17,
+        "title": "Making a URL Shortener in Go - Pt.2 - Making a basic HTTP server in Go"
+    },
+    "Ruby on Rails Crash Course - Ruby Language Basics": {
+        "url": "https://youtube.com/watch?v=w9yNsTAp-Mg",
+        "duration": 119,
+        "title": "[2024] Ruby Programming Crash Course -  Complete tutorial under 2 hours"
+    },
+    "Ruby on Rails Crash Course - Rails MVC Convention": {
+        "url": "https://youtube.com/watch?v=2DvrRadXwWY",
+        "duration": 4,
+        "title": "Ruby on Rails in 100 Seconds"
+    },
+    "Ruby on Rails Crash Course - Active Record Migrations & Models": {
+        "url": "https://youtube.com/watch?v=jQz7ps-MYYw",
+        "duration": 9,
+        "title": "Ruby On Rails - Migrations"
+    },
+    "Ruby on Rails Crash Course - Action Controller & Routing": {
+        "url": "https://youtube.com/watch?v=2DvrRadXwWY",
+        "duration": 4,
+        "title": "Ruby on Rails in 100 Seconds"
+    },
+    "Ruby on Rails Crash Course - Action View & Helpers": {
+        "url": "https://youtube.com/watch?v=B3Fbujmgo60",
+        "duration": 125,
+        "title": "Ruby On Rails Crash Course"
+    },
+    "Ruby on Rails Crash Course - Devise Authentication": {
+        "url": "https://youtube.com/watch?v=dTpyInyvQ2Y",
+        "duration": 21,
+        "title": "Build a Blog with Rails Part 10: Authentication with Devise"
+    },
+    "Ruby on Rails Crash Course - Hotwire & Turbo": {
+        "url": "https://youtube.com/watch?v=8fByoLr2jBc",
+        "duration": 17,
+        "title": "Ruby on Rails Hotwire + Turbo for Beginners"
+    },
+    "Ruby on Rails Crash Course - Action Mailer & Active Job": {
+        "url": "https://youtube.com/watch?v=2DvrRadXwWY",
+        "duration": 4,
+        "title": "Ruby on Rails in 100 Seconds"
+    },
+    "Ruby on Rails Crash Course - RSpec Testing": {
+        "url": "https://youtube.com/watch?v=K6RPMhcRICE",
+        "duration": 17,
+        "title": "Ruby TDD Basics with RSpec (Test Driven RSpec, Ep 01)"
+    },
+    "Ruby on Rails Crash Course - Final Project: Project Management Tool": {
+        "url": "https://youtube.com/watch?v=B3Fbujmgo60",
+        "duration": 125,
+        "title": "Ruby On Rails Crash Course"
+    },
+    "Backend Security Engineering - Threat Modeling": {
+        "url": "https://youtube.com/watch?v=b0CyT04tERA",
+        "duration": 13,
+        "title": "Security Fundamentals: Threat Modeling"
+    },
+    "Backend Security Engineering - Injection Attacks": {
+        "url": "https://youtube.com/watch?v=jrHRe9lSqqA",
+        "duration": 11,
+        "title": "What Is a Prompt Injection Attack?"
+    },
+    "Backend Security Engineering - Cross-Site Scripting & CSRF": {
+        "url": "https://youtube.com/watch?v=z4LhLJnmoZ0",
+        "duration": 10,
+        "title": "Cross-Site Scripting: A 25-Year Threat That Is Still Going Strong"
+    },
+    "Backend Security Engineering - Authentication Vulnerabilities": {
+        "url": "https://youtube.com/watch?v=xB1C1xZZW4k",
+        "duration": 170,
+        "title": "20. Backend Security: Everything You Need to Know"
+    },
+    "Backend Security Engineering - Session Management Security": {
+        "url": "https://youtube.com/watch?v=6WZ6S-qmtqY",
+        "duration": 10,
+        "title": "Top 12 Tips For API Security"
+    },
+    "Backend Security Engineering - Authorization & Broken Access Control": {
+        "url": "https://youtube.com/watch?v=vUFVxoV5y_I",
+        "duration": 7,
+        "title": "Broken Access Control Explained: OWASP Top 10 A01 Explained with Examples"
+    },
+    "Backend Security Engineering - Data Encryption & Key Management": {
+        "url": "https://youtube.com/watch?v=4NUtp8Lw_OQ",
+        "duration": 51,
+        "title": "Key Management 101: DEKs, KEKs, and Credentials Living Together, Oh My!"
+    },
+    "Backend Security Engineering - Rate Limiting & DDoS Mitigation": {
+        "url": "https://youtube.com/watch?v=FsB_nRGdeLs",
+        "duration": 9,
+        "title": "API Security Explained: Rate Limiting, CORS, SQL Injection, CSRF, XSS & More"
+    },
+    "Backend Security Engineering - Security Logging & Monitoring": {
+        "url": "https://youtube.com/watch?v=hs5pYwwz5FU",
+        "duration": 7,
+        "title": "Security Logging & Monitoring Failures | OWASP Top 10 Explained with Demo"
+    },
+    "Backend Security Engineering - Final Project: Penetration Test & Patch": {
+        "url": "https://youtube.com/watch?v=B7tTQ272OHE",
+        "duration": 15,
+        "title": "Simple Penetration Testing Tutorial for Beginners!"
+    },
+    "Serverless & Cloud Functions - What is Serverless?": {
+        "url": "https://youtube.com/watch?v=vxJobGtqKVM",
+        "duration": 7,
+        "title": "What is Serverless?"
+    },
+    "Serverless & Cloud Functions - AWS Lambda & Serverless Framework": {
+        "url": "https://youtube.com/watch?v=eOBq__h4OJ4",
+        "duration": 3,
+        "title": "Introduction to AWS Lambda - Serverless Compute on Amazon Web Services"
+    },
+    "Serverless & Cloud Functions - Event-Driven Architecture": {
+        "url": "https://youtube.com/watch?v=gOuAqRaDdHA",
+        "duration": 7,
+        "title": "Event-Driven Architecture: Explained in 7 Minutes!"
+    },
+    "Serverless & Cloud Functions - State Management & DynamoDB": {
+        "url": "https://youtube.com/watch?v=QZWUGmq6x4I",
+        "duration": 6,
+        "title": "AWS Lambda & DynamoDB Explained: Serverless vs. NoSQL"
+    },
+    "Serverless & Cloud Functions - Vercel & Netlify Serverless Functions": {
+        "url": "https://youtube.com/watch?v=fW9jqCO-gpo",
+        "duration": 5,
+        "title": "Up and Running with Serverless Functions: Create Your First Serverless Function"
+    },
+    "Serverless & Cloud Functions - Cloudflare Workers & Edge Computing": {
+        "url": "https://youtube.com/watch?v=42E8DWdZgYc",
+        "duration": 2,
+        "title": "How Cloudflare Workers delivers serverless computing"
+    },
+    "Serverless & Cloud Functions - Handling Cold Starts": {
+        "url": "https://youtube.com/watch?v=XW8OjIM3cEM",
+        "duration": 4,
+        "title": "Why Do GCP Cloud Functions Have Cold Start Latency? - Cloud Stack Studio"
+    },
+    "Serverless & Cloud Functions - Logging & Observability": {
+        "url": "https://youtube.com/watch?v=io-C0QersXo",
+        "duration": 4,
+        "title": "How Do You Establish Microservices Observability For Logging And Monitoring? - Cloud Stack Studio"
+    },
+    "Serverless & Cloud Functions - CI/CD for Serverless": {
+        "url": "https://youtube.com/watch?v=I3e9N89KTWU",
+        "duration": 9,
+        "title": "How to use Serverless Computing in the Cloud - AWS Lambda, Azure Function, Google Cloud Function"
+    },
+    "Serverless & Cloud Functions - Final Project: Image Processing Pipeline": {
+        "url": "https://youtube.com/watch?v=WIcneTCQRT0",
+        "duration": 5,
+        "title": "Cloud Functions: GCP Serverless Computing Explained for Beginners"
+    },
+    "MongoDB Database Development - Introduction to NoSQL": {
+        "url": "https://youtube.com/watch?v=0buKQHokLK8",
+        "duration": 8,
+        "title": "How do NoSQL databases work? Simply Explained!"
+    },
+    "MongoDB Database Development - CRUD Operations": {
+        "url": "https://youtube.com/watch?v=ofme2o29ngU",
+        "duration": 30,
+        "title": "MongoDB Crash Course"
+    },
+    "MongoDB Database Development - Schema Design in MongoDB": {
+        "url": "https://youtube.com/watch?v=hmGz79ae2AY",
+        "duration": 7,
+        "title": "MongoDB Data Modeling and Schema Fundamentals | From Relational to Document Model"
+    },
+    "MongoDB Database Development - Indexes & Performance": {
+        "url": "https://youtube.com/watch?v=2KFtaZw4u90",
+        "duration": 13,
+        "title": "MongoDB Indexing Guide: How to Create, View, and Drop Indexes (Tutorial)"
+    },
+    "MongoDB Database Development - The Aggregation Pipeline": {
+        "url": "https://youtube.com/watch?v=7F0a1_ZLepI",
+        "duration": 9,
+        "title": "How to Build an Aggregation Pipeline in MongoDB Atlas"
+    },
+    "MongoDB Database Development - Mongoose ODM for Node.js": {
+        "url": "https://youtube.com/watch?v=k42Wrew-usU",
+        "duration": 4,
+        "title": "Mongoose ODM Explained: Your Guide to MongoDB with Mongoose"
+    },
+    "MongoDB Database Development - Geospatial Queries": {
+        "url": "https://youtube.com/watch?v=V8LNyiBACLo",
+        "duration": 35,
+        "title": "MySQL 5.7, 8.0 and MongoDB: Geospatial Introduction"
+    },
+    "MongoDB Database Development - Transactions & ACID in Mongo": {
+        "url": "https://youtube.com/watch?v=bdS03tgD2QQ",
+        "duration": 23,
+        "title": "MongoDB & Node.js: Create an ACID Transaction (Part 3 of 4)"
+    },
+    "MongoDB Database Development - MongoDB Atlas & Cloud Deploy": {
+        "url": "https://youtube.com/watch?v=HtkjlXIIejg",
+        "duration": 16,
+        "title": "MongoDB Atlas Tutorial: Deploying Your Database to the Cloud (Step-by-Step Tutorial) | Part #95"
+    },
+    "MongoDB Database Development - Final Project: Analytics Dashboard Data": {
+        "url": "https://youtube.com/watch?v=5PrZvPeUw60",
+        "duration": 83,
+        "title": "COMPLETE Data Analytics Portfolio Project in 6 EASY Steps | Python + SQL + Power BI"
+    },
+    "MySQL Database Mastery - Relational Database Concepts": {
+        "url": "https://youtube.com/watch?v=zDNAOM6Mx4E",
+        "duration": 8,
+        "title": "What Is a Relational Database? | Beginner’s Guide"
+    },
+    "MySQL Database Mastery - Data Definition Language (DDL)": {
+        "url": "https://youtube.com/watch?v=CSX0OlOYWps",
+        "duration": 6,
+        "title": "Data Definition Language (DDL)"
+    },
+    "MySQL Database Mastery - Data Manipulation Language (DML)": {
+        "url": "https://youtube.com/watch?v=6CzfqZU2k0c",
+        "duration": 14,
+        "title": "4. What is Data Manipulation Language in SQL? Using SELECT, INSERT, UPDATE, DELETE commands in MySQL"
+    },
+    "MySQL Database Mastery - Complex Joins": {
+        "url": "https://youtube.com/watch?v=G3lJAxg1cy8",
+        "duration": 5,
+        "title": "Learn MySQL joins in 5 minutes!"
+    },
+    "MySQL Database Mastery - Grouping & Aggregate Functions": {
+        "url": "https://youtube.com/watch?v=mX61Ww3wRgU",
+        "duration": 31,
+        "title": "Master the SQL SELECT statement part 06: Aggregate Functions, GROUP BY and HAVING clauses"
+    },
+    "MySQL Database Mastery - Stored Procedures & Functions": {
+        "url": "https://youtube.com/watch?v=7vnxpcqmqNQ",
+        "duration": 13,
+        "title": "Stored Procedures in MySQL | Advanced MySQL Series"
+    },
+    "MySQL Database Mastery - Triggers & Events": {
+        "url": "https://youtube.com/watch?v=QMUZ5HfWMRc",
+        "duration": 15,
+        "title": "Triggers and Events in MySQL | Advanced MySQL Series"
+    },
+    "MySQL Database Mastery - Views & Security": {
+        "url": "https://youtube.com/watch?v=wciubfRhvtM",
+        "duration": 6,
+        "title": "MySQL VIEWS are awesome"
+    },
+    "MySQL Database Mastery - Backup, Restore & Replication": {
+        "url": "https://youtube.com/watch?v=QDZrmbf7tM4",
+        "duration": 16,
+        "title": "10 Configure mysql replication with Percona XtraBackup xbstream | mysql replication tutorial"
+    },
+    "MySQL Database Mastery - Final Project: E-Commerce Schema": {
+        "url": "https://youtube.com/watch?v=1HamqOuv2Cw",
+        "duration": 16,
+        "title": "eCommerce Database Design: Diagram & Explanation"
+    },
+    "PostgreSQL Advanced Queries - PostgreSQL Unique Features": {
+        "url": "https://youtube.com/watch?v=YON9PliOYFk",
+        "duration": 8,
+        "title": "5 Secrets for making PostgreSQL run BLAZING FAST. How to improve database performance."
+    },
+    "PostgreSQL Advanced Queries - Common Table Expressions (CTEs)": {
+        "url": "https://youtube.com/watch?v=ZaFMM-vNlvc",
+        "duration": 8,
+        "title": "SQL CTEs (Common Table Expressions) - Why and How to Use Them"
+    },
+    "PostgreSQL Advanced Queries - Window Functions": {
+        "url": "https://youtube.com/watch?v=rIcB4zMYMas",
+        "duration": 8,
+        "title": "SQL Window Functions | Clearly Explained | PARTITION BY, ORDER BY, ROW_NUMBER, RANK, DENSE_RANK"
+    },
+    "PostgreSQL Advanced Queries - Working with JSONB": {
+        "url": "https://youtube.com/watch?v=O4Emf8-u-mA",
+        "duration": 4,
+        "title": "JSON vs JSONB in PostgreSQL"
+    },
+    "PostgreSQL Advanced Queries - Full-Text Search": {
+        "url": "https://youtube.com/watch?v=GRwIa-ce7RA",
+        "duration": 5,
+        "title": "Master Postgres Full-text Search in 5 Minutes"
+    },
+    "PostgreSQL Advanced Queries - Table Partitioning": {
+        "url": "https://youtube.com/watch?v=oJj-pltxBUM",
+        "duration": 12,
+        "title": "PostgreSQL Partitioning Tutorial"
+    },
+    "PostgreSQL Advanced Queries - Materialized Views": {
+        "url": "https://youtube.com/watch?v=WzkBZ0byoYE",
+        "duration": 17,
+        "title": "Materialized View in SQL | Faster SQL Queries using Materialized Views"
+    },
+    "PostgreSQL Advanced Queries - Advanced Indexing": {
+        "url": "https://youtube.com/watch?v=BIlFTFrEFOI",
+        "duration": 4,
+        "title": "SQL indexing best practices | How to make your database FASTER!"
+    },
+    "PostgreSQL Advanced Queries - Understanding EXPLAIN ANALYZE": {
+        "url": "https://youtube.com/watch?v=GmX8tjT7UcQ",
+        "duration": 8,
+        "title": "Understanding Explain and Explain Analyze in PostgreSQL"
+    },
+    "PostgreSQL Advanced Queries - Final Project: Data Warehouse Queries": {
+        "url": "https://youtube.com/watch?v=AuuLqKPldxs",
+        "duration": 46,
+        "title": "Data Warehousing on PostgreSQL - Ron Dunn - FOSSASIA Summit 2016"
+    },
+    "Database Design & Normalization - Entity-Relationship (ER) Modeling": {
+        "url": "https://youtube.com/watch?v=wOD02sezmX8",
+        "duration": 9,
+        "title": "Basic Concepts of Entity-Relationship Model"
+    },
+    "Database Design & Normalization - First Normal Form (1NF)": {
+        "url": "https://youtube.com/watch?v=GFQaEYEc8_8",
+        "duration": 29,
+        "title": "Learn Database Normalization - 1NF, 2NF, 3NF, 4NF, 5NF"
+    },
+    "Database Design & Normalization - Second Normal Form (2NF)": {
+        "url": "https://youtube.com/watch?v=A9sezRxNhWY",
+        "duration": 2,
+        "title": "The Second Normal Form - 2NF"
+    },
+    "Database Design & Normalization - Third Normal Form (3NF)": {
+        "url": "https://youtube.com/watch?v=aAx_JoEDXQA",
+        "duration": 4,
+        "title": "Third Normal Form (3NF) | Database Normalization | DBMS"
+    },
+    "Database Design & Normalization - Boyce-Codd Normal Form (BCNF)": {
+        "url": "https://youtube.com/watch?v=VWnKUKH4tLg",
+        "duration": 14,
+        "title": "Learn Boyce-Codd Normal Form (BCNF)"
+    },
+    "Database Design & Normalization - Denormalization Strategies": {
+        "url": "https://youtube.com/watch?v=4bTq0GdSeQs",
+        "duration": 19,
+        "title": "Learn Database Denormalization"
+    },
+    "Database Design & Normalization - Handling Hierarchical Data": {
+        "url": "https://youtube.com/watch?v=GFQaEYEc8_8",
+        "duration": 29,
+        "title": "Learn Database Normalization - 1NF, 2NF, 3NF, 4NF, 5NF"
+    },
+    "Database Design & Normalization - Polymorphic Associations": {
+        "url": "https://youtube.com/watch?v=GFQaEYEc8_8",
+        "duration": 29,
+        "title": "Learn Database Normalization - 1NF, 2NF, 3NF, 4NF, 5NF"
+    },
+    "Database Design & Normalization - Historical Data & Soft Deletes": {
+        "url": "https://youtube.com/watch?v=ygfikznRjpw",
+        "duration": 5,
+        "title": "SQL Normalization - The Basics - 1st, 2nd, 3rd Normal Form Software Engineering Tutorial"
+    },
+    "Database Design & Normalization - Final Project: Hospital System DB": {
+        "url": "https://youtube.com/watch?v=mUIRYURHGnQ",
+        "duration": 5,
+        "title": "hospital management system database design of CDAC final project | ER diagram using mysql workbench"
+    },
+    "NoSQL Database Systems - The CAP Theorem": {
+        "url": "https://youtube.com/watch?v=BHqjEjzAicA",
+        "duration": 6,
+        "title": "CAP Theorem Simplified"
+    },
+    "NoSQL Database Systems - Key-Value Stores (Redis)": {
+        "url": "https://youtube.com/watch?v=-kfTKdfIn0M",
+        "duration": 3,
+        "title": "Key-Value Stores Explained: Simple NoSQL Databases for Beginners"
+    },
+    "NoSQL Database Systems - Document Stores (MongoDB, Couchbase)": {
+        "url": "https://youtube.com/watch?v=gyvRNMp_1P8",
+        "duration": 56,
+        "title": "NoSQL for DBAs - Migrating from RDBMS to a schema-less world"
+    },
+    "NoSQL Database Systems - Wide-Column Stores (Cassandra)": {
+        "url": "https://youtube.com/watch?v=ziq7FUKpCS8",
+        "duration": 2,
+        "title": "Cassandra in 100 Seconds"
+    },
+    "NoSQL Database Systems - Graph Databases (Neo4j)": {
+        "url": "https://youtube.com/watch?v=REVkXVxvMQE",
+        "duration": 11,
+        "title": "What is a graph database? (in 10 minutes)"
+    },
+    "NoSQL Database Systems - Time-Series Databases (InfluxDB)": {
+        "url": "https://youtube.com/watch?v=wBWTj-1XiRU",
+        "duration": 4,
+        "title": "InfluxDB: The Basics of Time Series Data"
+    },
+    "NoSQL Database Systems - Search Engines (Elasticsearch)": {
+        "url": "https://youtube.com/watch?v=ZP0NmfyfsoM",
+        "duration": 10,
+        "title": "What is Elasticsearch?"
+    },
+    "NoSQL Database Systems - Data Modeling in NoSQL": {
+        "url": "https://youtube.com/watch?v=0buKQHokLK8",
+        "duration": 8,
+        "title": "How do NoSQL databases work? Simply Explained!"
+    },
+    "NoSQL Database Systems - Polyglot Persistence": {
+        "url": "https://youtube.com/watch?v=50ifNtFAUXg",
+        "duration": 26,
+        "title": "NoSQL Polyglot Persistence: Tools and Integrations - William Lyon"
+    },
+    "NoSQL Database Systems - Final Project: Architecture Proposal": {
+        "url": "https://youtube.com/watch?v=0buKQHokLK8",
+        "duration": 8,
+        "title": "How do NoSQL databases work? Simply Explained!"
+    },
+    "Redis Caching & Pub/Sub - Introduction to Redis": {
+        "url": "https://youtube.com/watch?v=G1rOthIU-uo",
+        "duration": 2,
+        "title": "Redis in 100 Seconds"
+    },
+    "Redis Caching & Pub/Sub - Data Structures in Redis": {
+        "url": "https://youtube.com/watch?v=G1rOthIU-uo",
+        "duration": 2,
+        "title": "Redis in 100 Seconds"
+    },
+    "Redis Caching & Pub/Sub - Caching Patterns": {
+        "url": "https://youtube.com/watch?v=KIFA_fFzSbo",
+        "duration": 10,
+        "title": "Understanding Redis Pub/Sub (Getting Started)"
+    },
+    "Redis Caching & Pub/Sub - Eviction Policies & TTL": {
+        "url": "https://youtube.com/watch?v=G1rOthIU-uo",
+        "duration": 2,
+        "title": "Redis in 100 Seconds"
+    },
+    "Redis Caching & Pub/Sub - Redis as a Message Queue": {
+        "url": "https://youtube.com/watch?v=KIFA_fFzSbo",
+        "duration": 10,
+        "title": "Understanding Redis Pub/Sub (Getting Started)"
+    },
+    "Redis Caching & Pub/Sub - Pub/Sub Messaging": {
+        "url": "https://youtube.com/watch?v=KIFA_fFzSbo",
+        "duration": 10,
+        "title": "Understanding Redis Pub/Sub (Getting Started)"
+    },
+    "Redis Caching & Pub/Sub - Transactions & Lua Scripting": {
+        "url": "https://youtube.com/watch?v=KIFA_fFzSbo",
+        "duration": 10,
+        "title": "Understanding Redis Pub/Sub (Getting Started)"
+    },
+    "Redis Caching & Pub/Sub - Redis Persistence": {
+        "url": "https://youtube.com/watch?v=KIFA_fFzSbo",
+        "duration": 10,
+        "title": "Understanding Redis Pub/Sub (Getting Started)"
+    },
+    "Redis Caching & Pub/Sub - High Availability & Scaling": {
+        "url": "https://youtube.com/watch?v=KIFA_fFzSbo",
+        "duration": 10,
+        "title": "Understanding Redis Pub/Sub (Getting Started)"
+    },
+    "Redis Caching & Pub/Sub - Final Project: Leaderboard System": {
+        "url": "https://youtube.com/watch?v=KIFA_fFzSbo",
+        "duration": 10,
+        "title": "Understanding Redis Pub/Sub (Getting Started)"
+    },
+    "Introduction to SQL - What is a Database?": {
+        "url": "https://youtube.com/watch?v=27axs9dO7AE",
+        "duration": 4,
+        "title": "What is SQL? [in 4 minutes for beginners]"
+    },
+    "Introduction to SQL - SELECT & Filtering": {
+        "url": "https://youtube.com/watch?v=h0nxCDiD-zg",
+        "duration": 45,
+        "title": "SQL Tutorial for Beginners"
+    },
+    "Introduction to SQL - Sorting & Limiting": {
+        "url": "https://youtube.com/watch?v=zgYqUP_PhQo",
+        "duration": 11,
+        "title": "Group By + Order By in MySQL | Beginner MySQL Series"
+    },
+    "Introduction to SQL - String & Math Functions": {
+        "url": "https://youtube.com/watch?v=NOTWx5s-s1o",
+        "duration": 26,
+        "title": "SQL String Functions (Visually Explained) | A Detailed Guide | #SQL Course 13"
+    },
+    "Introduction to SQL - Data Modification": {
+        "url": "https://youtube.com/watch?v=h0nxCDiD-zg",
+        "duration": 45,
+        "title": "SQL Tutorial for Beginners"
+    },
+    "Introduction to SQL - Grouping Data": {
+        "url": "https://youtube.com/watch?v=x2_mOJ3skSc",
+        "duration": 5,
+        "title": "SQL Group By: An Explanation and How To Use It"
+    },
+    "Introduction to SQL - Inner Joins": {
+        "url": "https://youtube.com/watch?v=G3lJAxg1cy8",
+        "duration": 5,
+        "title": "Learn MySQL joins in 5 minutes!"
+    },
+    "Introduction to SQL - Left & Right Joins": {
+        "url": "https://youtube.com/watch?v=G3lJAxg1cy8",
+        "duration": 5,
+        "title": "Learn MySQL joins in 5 minutes!"
+    },
+    "Introduction to SQL - Table Creation": {
+        "url": "https://youtube.com/watch?v=XfrgCK6BX5w",
+        "duration": 8,
+        "title": "MySQL: How to create a TABLE"
+    },
+    "Introduction to SQL - Final Project: Library Database": {
+        "url": "https://youtube.com/watch?v=SZuRjKW8n8w",
+        "duration": 75,
+        "title": "SQL End to End Project for Beginner || Library DataBase Management System || Rahul Inchal"
+    },
+    "Database Performance & Indexing - Anatomy of a Database Query": {
+        "url": "https://youtube.com/watch?v=BIlFTFrEFOI",
+        "duration": 4,
+        "title": "SQL indexing best practices | How to make your database FASTER!"
+    },
+    "Database Performance & Indexing - How Indexes Work": {
+        "url": "https://youtube.com/watch?v=BIlFTFrEFOI",
+        "duration": 4,
+        "title": "SQL indexing best practices | How to make your database FASTER!"
+    },
+    "Database Performance & Indexing - Clustered vs Non-Clustered Indexes": {
+        "url": "https://youtube.com/watch?v=ITcOiLSfVJQ",
+        "duration": 8,
+        "title": "Clustered vs. Nonclustered Index Structures in SQL Server"
+    },
+    "Database Performance & Indexing - Composite Indexes": {
+        "url": "https://youtube.com/watch?v=BIlFTFrEFOI",
+        "duration": 4,
+        "title": "SQL indexing best practices | How to make your database FASTER!"
+    },
+    "Database Performance & Indexing - Covering Indexes": {
+        "url": "https://youtube.com/watch?v=BIlFTFrEFOI",
+        "duration": 4,
+        "title": "SQL indexing best practices | How to make your database FASTER!"
+    },
+    "Database Performance & Indexing - Index Pitfalls": {
+        "url": "https://youtube.com/watch?v=BIlFTFrEFOI",
+        "duration": 4,
+        "title": "SQL indexing best practices | How to make your database FASTER!"
+    },
+    "Database Performance & Indexing - Query Profiling": {
+        "url": "https://youtube.com/watch?v=BIlFTFrEFOI",
+        "duration": 4,
+        "title": "SQL indexing best practices | How to make your database FASTER!"
+    },
+    "Database Performance & Indexing - Connection Pooling": {
+        "url": "https://youtube.com/watch?v=t5ffWcsJcSg",
+        "duration": 2,
+        "title": "Use Connection Pooling to Improve your Application Performance"
+    },
+    "Database Performance & Indexing - Database Sharding & Read Replicas": {
+        "url": "https://youtube.com/watch?v=jLEp1XI_L6Q",
+        "duration": 7,
+        "title": "Database Replication & Sharding Explained"
+    },
+    "Database Performance & Indexing - Final Project: Query Optimization": {
+        "url": "https://youtube.com/watch?v=BIlFTFrEFOI",
+        "duration": 4,
+        "title": "SQL indexing best practices | How to make your database FASTER!"
+    },
+    "Firebase & Firestore - Firebase Ecosystem Overview": {
+        "url": "https://youtube.com/watch?v=9kRgVxULbag",
+        "duration": 22,
+        "title": "Firebase - Ultimate Beginner's Guide"
+    },
+    "Firebase & Firestore - Firebase Authentication": {
+        "url": "https://youtube.com/watch?v=_Xczf06n6x0",
+        "duration": 24,
+        "title": "Simple Login & Register with Firebase Authentication & Firestore using JavaScript | HTML | CSS"
+    },
+    "Firebase & Firestore - Firestore Data Model": {
+        "url": "https://youtube.com/watch?v=jm66TSlVtcc",
+        "duration": 9,
+        "title": "Model Relational Data in Firestore NoSQL"
+    },
+    "Firebase & Firestore - CRUD in Firestore": {
+        "url": "https://youtube.com/watch?v=Ioo6ytSQ6D8",
+        "duration": 37,
+        "title": "Firebase Firestore Explained: What Most CRUD Tutorials Get Wrong (2026)"
+    },
+    "Firebase & Firestore - Real-time Listeners": {
+        "url": "https://youtube.com/watch?v=0aU7v8GO0oY",
+        "duration": 6,
+        "title": "Firebase Realtime Database vs Firestore (2024): Which One is Better for Your Application?"
+    },
+    "Firebase & Firestore - Complex Queries & Indexes": {
+        "url": "https://youtube.com/watch?v=Ofux_4c94FI",
+        "duration": 17,
+        "title": "How do queries work in Cloud Firestore? | Get to know Cloud Firestore #2"
+    },
+    "Firebase & Firestore - Firestore Security Rules": {
+        "url": "https://youtube.com/watch?v=Dz5tsfknvzo",
+        "duration": 5,
+        "title": "Firebase 9 Tutorial - Firestore Security Rules"
+    },
+    "Firebase & Firestore - Cloud Functions for Firebase": {
+        "url": "https://youtube.com/watch?v=2u6Zb36OQjM",
+        "duration": 19,
+        "title": "Getting started with Cloud Functions"
+    },
+    "Firebase & Firestore - Firebase Storage & Hosting": {
+        "url": "https://youtube.com/watch?v=9kRgVxULbag",
+        "duration": 22,
+        "title": "Firebase - Ultimate Beginner's Guide"
+    },
+    "Firebase & Firestore - Final Project: Real-time Chat Web App": {
+        "url": "https://youtube.com/watch?v=_akUxjbySww",
+        "duration": 19,
+        "title": "Build a Real-Time Chat App with Angular & Firebase"
+    },
+    "Database Migrations & DevOps - The Need for Database Version Control": {
+        "url": "https://youtube.com/watch?v=KjPlcXkk7xY",
+        "duration": 17,
+        "title": "CI/CD for database - 2 devops tools for DB versioning and migration | liquibase and flyway"
+    },
+    "Database Migrations & DevOps - Migration Tools Overview": {
+        "url": "https://youtube.com/watch?v=hqF-OExJNfQ",
+        "duration": 5,
+        "title": "What Are Database Migrations"
+    },
+    "Database Migrations & DevOps - Writing Up & Down Migrations": {
+        "url": "https://youtube.com/watch?v=mMsZPZKNc4g",
+        "duration": 27,
+        "title": "Database Migrations Explained"
+    },
+    "Database Migrations & DevOps - Data Migrations vs Schema Migrations": {
+        "url": "https://youtube.com/watch?v=hqF-OExJNfQ",
+        "duration": 5,
+        "title": "What Are Database Migrations"
+    },
+    "Database Migrations & DevOps - Zero-Downtime Migrations": {
+        "url": "https://youtube.com/watch?v=3mj6Ni7sRN4",
+        "duration": 39,
+        "title": "Update your Database Schema with Zero Downtime Migrations | DevNation Tech Talk"
+    },
+    "Database Migrations & DevOps - Managing State in CI/CD": {
+        "url": "https://youtube.com/watch?v=KjPlcXkk7xY",
+        "duration": 17,
+        "title": "CI/CD for database - 2 devops tools for DB versioning and migration | liquibase and flyway"
+    },
+    "Database Migrations & DevOps - Database Seeding": {
+        "url": "https://youtube.com/watch?v=mMsZPZKNc4g",
+        "duration": 27,
+        "title": "Database Migrations Explained"
+    },
+    "Database Migrations & DevOps - Disaster Recovery & Backups": {
+        "url": "https://youtube.com/watch?v=OmASCUJEVy8",
+        "duration": 11,
+        "title": "🔥 The Ultimate Guide to Disaster Recovery: RTO, RPO, & Failover!"
+    },
+    "Database Migrations & DevOps - Blue-Green Database Deployments": {
+        "url": "https://youtube.com/watch?v=23EghFNQdj4",
+        "duration": 7,
+        "title": "What is Blue Green Deployment?"
+    },
+    "Database Migrations & DevOps - Final Project: CI/CD Pipeline Setup": {
+        "url": "https://youtube.com/watch?v=KjPlcXkk7xY",
+        "duration": 17,
+        "title": "CI/CD for database - 2 devops tools for DB versioning and migration | liquibase and flyway"
+    },
+    "REST API Design & Development - Principles of REST": {
+        "url": "https://youtube.com/watch?v=-mN3VyJuCjM",
+        "duration": 5,
+        "title": "What Is REST API? Examples And How To Use It: Crash Course System Design #3"
+    },
+    "REST API Design & Development - HTTP Methods & CRUD": {
+        "url": "https://youtube.com/watch?v=-mN3VyJuCjM",
+        "duration": 5,
+        "title": "What Is REST API? Examples And How To Use It: Crash Course System Design #3"
+    },
+    "REST API Design & Development - HTTP Status Codes": {
+        "url": "https://youtube.com/watch?v=qmpUfWN7hh4",
+        "duration": 5,
+        "title": "HTTP Status Codes Explained In 5 Minutes"
+    },
+    "REST API Design & Development - API Endpoint Naming Conventions": {
+        "url": "https://youtube.com/watch?v=7nm1pYuKAhY",
+        "duration": 12,
+        "title": "Deep Dive into REST API Design and Implementation Best Practices"
+    },
+    "REST API Design & Development - Filtering, Sorting & Pagination": {
+        "url": "https://youtube.com/watch?v=kL_zm6ZYeDs",
+        "duration": 10,
+        "title": "ASP.NET Core Filtering, Sorting & Pagination | Step-by-Step Web API Tutorial"
+    },
+    "REST API Design & Development - Handling Errors Gracefully": {
+        "url": "https://youtube.com/watch?v=7nm1pYuKAhY",
+        "duration": 12,
+        "title": "Deep Dive into REST API Design and Implementation Best Practices"
+    },
+    "REST API Design & Development - API Versioning Strategies": {
+        "url": "https://youtube.com/watch?v=42J4KMHUJjE",
+        "duration": 4,
+        "title": "REST API - Versioning REST APIs"
+    },
+    "REST API Design & Development - HATEOAS": {
+        "url": "https://youtube.com/watch?v=7nm1pYuKAhY",
+        "duration": 12,
+        "title": "Deep Dive into REST API Design and Implementation Best Practices"
+    },
+    "REST API Design & Development - Documenting APIs with OpenAPI/Swagger": {
+        "url": "https://youtube.com/watch?v=PenvYHJ9Koc",
+        "duration": 5,
+        "title": "Understand OpenAPI in 5 Minutes With Examples"
+    },
+    "REST API Design & Development - Final Project: Standardized REST API": {
+        "url": "https://youtube.com/watch?v=-mN3VyJuCjM",
+        "duration": 5,
+        "title": "What Is REST API? Examples And How To Use It: Crash Course System Design #3"
+    },
+    "GraphQL APIs with Apollo - REST vs GraphQL": {
+        "url": "https://youtube.com/watch?v=yWzKJPw_VzM",
+        "duration": 5,
+        "title": "What Is GraphQL? REST vs. GraphQL"
+    },
+    "GraphQL APIs with Apollo - Schemas & Types": {
+        "url": "https://youtube.com/watch?v=Zg4XIpnLWQg",
+        "duration": 7,
+        "title": "Learn GraphQL in 7 Minutes For Beginners"
+    },
+    "GraphQL APIs with Apollo - Writing Queries": {
+        "url": "https://youtube.com/watch?v=Zg4XIpnLWQg",
+        "duration": 7,
+        "title": "Learn GraphQL in 7 Minutes For Beginners"
+    },
+    "GraphQL APIs with Apollo - Mutations": {
+        "url": "https://youtube.com/watch?v=Zg4XIpnLWQg",
+        "duration": 7,
+        "title": "Learn GraphQL in 7 Minutes For Beginners"
+    },
+    "GraphQL APIs with Apollo - Resolvers Implementation": {
+        "url": "https://youtube.com/watch?v=Zg4XIpnLWQg",
+        "duration": 7,
+        "title": "Learn GraphQL in 7 Minutes For Beginners"
+    },
+    "GraphQL APIs with Apollo - Apollo Server Setup": {
+        "url": "https://youtube.com/watch?v=Zg4XIpnLWQg",
+        "duration": 7,
+        "title": "Learn GraphQL in 7 Minutes For Beginners"
+    },
+    "GraphQL APIs with Apollo - The N+1 Problem & DataLoader": {
+        "url": "https://youtube.com/watch?v=uCbFMZYQbxE",
+        "duration": 16,
+        "title": "GraphQL N+1 Problem"
+    },
+    "GraphQL APIs with Apollo - GraphQL Subscriptions": {
+        "url": "https://youtube.com/watch?v=dqcHU5oAuwM",
+        "duration": 19,
+        "title": "GraphQL Subscriptions with Apollo Server v3"
+    },
+    "GraphQL APIs with Apollo - Apollo Client Integration": {
+        "url": "https://youtube.com/watch?v=Zg4XIpnLWQg",
+        "duration": 7,
+        "title": "Learn GraphQL in 7 Minutes For Beginners"
+    },
+    "GraphQL APIs with Apollo - Final Project: Fullstack GraphQL App": {
+        "url": "https://youtube.com/watch?v=Zg4XIpnLWQg",
+        "duration": 7,
+        "title": "Learn GraphQL in 7 Minutes For Beginners"
+    },
+    "API Security & OAuth 2.0 - API Security Fundamentals": {
+        "url": "https://youtube.com/watch?v=GcVtElYa17s",
+        "duration": 10,
+        "title": "API Authentication EXPLAINED! 🔐 OAuth vs JWT vs API Keys 🚀"
+    },
+    "API Security & OAuth 2.0 - API Keys vs Tokens": {
+        "url": "https://youtube.com/watch?v=GcVtElYa17s",
+        "duration": 10,
+        "title": "API Authentication EXPLAINED! 🔐 OAuth vs JWT vs API Keys 🚀"
+    },
+    "API Security & OAuth 2.0 - Introduction to OAuth 2.0": {
+        "url": "https://youtube.com/watch?v=ZV5yTm4pT8g",
+        "duration": 5,
+        "title": "OAuth 2 Explained In Simple Terms"
+    },
+    "API Security & OAuth 2.0 - OAuth 2.0 Grant Types": {
+        "url": "https://youtube.com/watch?v=ZV5yTm4pT8g",
+        "duration": 5,
+        "title": "OAuth 2 Explained In Simple Terms"
+    },
+    "API Security & OAuth 2.0 - OpenID Connect (OIDC)": {
+        "url": "https://youtube.com/watch?v=996OiexHze0",
+        "duration": 62,
+        "title": "OAuth 2.0 and OpenID Connect (in plain English)"
+    },
+    "API Security & OAuth 2.0 - Securing JSON Web Tokens (JWT)": {
+        "url": "https://youtube.com/watch?v=GcVtElYa17s",
+        "duration": 10,
+        "title": "API Authentication EXPLAINED! 🔐 OAuth vs JWT vs API Keys 🚀"
+    },
+    "API Security & OAuth 2.0 - Cross-Origin Resource Sharing (CORS)": {
+        "url": "https://youtube.com/watch?v=4KHiSt0oLJ0",
+        "duration": 3,
+        "title": "CORS in 100 Seconds"
+    },
+    "API Security & OAuth 2.0 - Rate Limiting & Throttling": {
+        "url": "https://youtube.com/watch?v=FsB_nRGdeLs",
+        "duration": 9,
+        "title": "API Security Explained: Rate Limiting, CORS, SQL Injection, CSRF, XSS & More"
+    },
+    "API Security & OAuth 2.0 - Input Validation & Sanitization": {
+        "url": "https://youtube.com/watch?v=ZV5yTm4pT8g",
+        "duration": 5,
+        "title": "OAuth 2 Explained In Simple Terms"
+    },
+    "API Security & OAuth 2.0 - Final Project: Secure OAuth Server": {
+        "url": "https://youtube.com/watch?v=ZV5yTm4pT8g",
+        "duration": 5,
+        "title": "OAuth 2 Explained In Simple Terms"
+    },
+    "Microservices Architecture - Monoliths vs Microservices": {
+        "url": "https://youtube.com/watch?v=NdeTGlZ__Do",
+        "duration": 11,
+        "title": "Monolithic vs Microservice Architecture: Which To Use and When?"
+    },
+    "Microservices Architecture - Domain-Driven Design (DDD)": {
+        "url": "https://youtube.com/watch?v=4rhzdZIDX_k",
+        "duration": 9,
+        "title": "Domain Driven Design: What You Need To Know"
+    },
+    "Microservices Architecture - Inter-Service Communication": {
+        "url": "https://youtube.com/watch?v=lTAcCNbJ7KE",
+        "duration": 5,
+        "title": "What Are Microservices Really All About? (And When Not To Use It)"
+    },
+    "Microservices Architecture - API Gateways & BFFs": {
+        "url": "https://youtube.com/watch?v=bA94kK9is9M",
+        "duration": 11,
+        "title": "Why do we use 'API Gateway' & 'Backends for frontends' in microservices"
+    },
+    "Microservices Architecture - Data Management in Microservices": {
+        "url": "https://youtube.com/watch?v=lL_j7ilk7rc",
+        "duration": 5,
+        "title": "Microservices Explained in 5 Minutes"
+    },
+    "Microservices Architecture - Service Discovery & Registration": {
+        "url": "https://youtube.com/watch?v=ecuEkmFs5Vk",
+        "duration": 8,
+        "title": "Master Service Discovery in Microservices | Eureka and Java Spring Boot"
+    },
+    "Microservices Architecture - Resiliency & Fault Tolerance": {
+        "url": "https://youtube.com/watch?v=RfPNuaj5Ax0",
+        "duration": 7,
+        "title": "Top 5 Microservices Resilience Patterns"
+    },
+    "Microservices Architecture - Centralized Logging & Distributed Tracing": {
+        "url": "https://youtube.com/watch?v=JF_6_nM02sU",
+        "duration": 2,
+        "title": "Microservices Challenges - Exception Tracking | What is Centralized Logging ? Java | Spring Boot"
+    },
+    "Microservices Architecture - Containerization & Orchestration": {
+        "url": "https://youtube.com/watch?v=lTAcCNbJ7KE",
+        "duration": 5,
+        "title": "What Are Microservices Really All About? (And When Not To Use It)"
+    },
+    "Microservices Architecture - Final Project: E-Commerce Microservices": {
+        "url": "https://youtube.com/watch?v=lL_j7ilk7rc",
+        "duration": 5,
+        "title": "Microservices Explained in 5 Minutes"
+    },
+    "API Testing with Postman - Introduction to Postman": {
+        "url": "https://youtube.com/watch?v=CLG0ha_a0q8",
+        "duration": 9,
+        "title": "Postman API Testing Tutorial | Postman Tutorial For Beginners 2025"
+    },
+    "API Testing with Postman - Environment Variables": {
+        "url": "https://youtube.com/watch?v=dCrqGBWvOc0",
+        "duration": 2,
+        "title": "Postman Environment Variables | Boost your API Testing"
+    },
+    "API Testing with Postman - Writing Test Scripts": {
+        "url": "https://youtube.com/watch?v=oXW-C2bM0wE",
+        "duration": 13,
+        "title": "How to Write and Automate API Tests in Postman with Proven Strategies"
+    },
+    "API Testing with Postman - Chaining Requests": {
+        "url": "https://youtube.com/watch?v=z1ljoM3jy90",
+        "duration": 8,
+        "title": "Postman Tutorial #73 - API Chaining in Postman- SetNextRequest Postman example"
+    },
+    "API Testing with Postman - Data-Driven Testing": {
+        "url": "https://youtube.com/watch?v=nTSJxQL297E",
+        "duration": 78,
+        "title": "Session 7: API Testing | Postman | Parameterisation | Data Driven Testing"
+    },
+    "API Testing with Postman - Postman Mock Servers": {
+        "url": "https://youtube.com/watch?v=n_7UUghLpco",
+        "duration": 7,
+        "title": "Master API Testing with Postman Mock Servers"
+    },
+    "API Testing with Postman - API Documentation Generation": {
+        "url": "https://youtube.com/watch?v=iwWaRIH-ACM",
+        "duration": 3,
+        "title": "How to Generate API Documentation in Postman [2026 Full Guide]"
+    },
+    "API Testing with Postman - Newman CLI": {
+        "url": "https://youtube.com/watch?v=H-N4JxuygJM",
+        "duration": 11,
+        "title": "Postman API Testing Tutorial 18 - How to use Newman"
+    },
+    "API Testing with Postman - CI/CD Integration": {
+        "url": "https://youtube.com/watch?v=1qU6fIDht-s",
+        "duration": 19,
+        "title": "All new Inbuilt CI/CD Integration of Postman with GitHub and GitHub Actions 🔥"
+    },
+    "API Testing with Postman - Final Project: Automated API Test Suite": {
+        "url": "https://youtube.com/watch?v=hLLTNWA255E",
+        "duration": 35,
+        "title": "How to Automate API Testing with Postman"
+    },
+    "WebSockets & Real-Time APIs - HTTP Polling vs WebSockets": {
+        "url": "https://youtube.com/watch?v=ZBM28ZPlin8",
+        "duration": 5,
+        "title": "Short Polling vs Long Polling vs WebSockets - System Design"
+    },
+    "WebSockets & Real-Time APIs - The WebSocket Protocol": {
+        "url": "https://youtube.com/watch?v=1BfCnjr_Vjg",
+        "duration": 9,
+        "title": "WebSockets in 100 Seconds & Beyond with Socket.io"
+    },
+    "WebSockets & Real-Time APIs - Introduction to Socket.io": {
+        "url": "https://youtube.com/watch?v=1BfCnjr_Vjg",
+        "duration": 9,
+        "title": "WebSockets in 100 Seconds & Beyond with Socket.io"
+    },
+    "WebSockets & Real-Time APIs - Emitting & Listening to Events": {
+        "url": "https://youtube.com/watch?v=1BfCnjr_Vjg",
+        "duration": 9,
+        "title": "WebSockets in 100 Seconds & Beyond with Socket.io"
+    },
+    "WebSockets & Real-Time APIs - Rooms & Namespaces": {
+        "url": "https://youtube.com/watch?v=1BfCnjr_Vjg",
+        "duration": 9,
+        "title": "WebSockets in 100 Seconds & Beyond with Socket.io"
+    },
+    "WebSockets & Real-Time APIs - Authentication over WebSockets": {
+        "url": "https://youtube.com/watch?v=1BfCnjr_Vjg",
+        "duration": 9,
+        "title": "WebSockets in 100 Seconds & Beyond with Socket.io"
+    },
+    "WebSockets & Real-Time APIs - Scaling WebSockets": {
+        "url": "https://youtube.com/watch?v=vXJsJ52vwAA",
+        "duration": 14,
+        "title": "How to scale WebSockets to millions of connections"
+    },
+    "WebSockets & Real-Time APIs - Integrating with REST": {
+        "url": "https://youtube.com/watch?v=fG4dkrlaZAA",
+        "duration": 7,
+        "title": "REST API (HTTP) vs Websockets - Concept Overview With Example"
+    },
+    "WebSockets & Real-Time APIs - Handling Disconnects & State": {
+        "url": "https://youtube.com/watch?v=fG4dkrlaZAA",
+        "duration": 7,
+        "title": "REST API (HTTP) vs Websockets - Concept Overview With Example"
+    },
+    "WebSockets & Real-Time APIs - Final Project: Collaborative Document Editor": {
+        "url": "https://youtube.com/watch?v=r_rCZiy3oIk",
+        "duration": 9,
+        "title": "How to Build a Real-Time Collaborative Text Editor Using Node.js, WebSocket, and React?"
+    },
+    "Introduction to APIs - What is an API?": {
+        "url": "https://youtube.com/watch?v=ByGJQzlzxQg",
+        "duration": 5,
+        "title": "What is an API (in 5 minutes)"
+    },
+    "Introduction to APIs - The HTTP Protocol": {
+        "url": "https://youtube.com/watch?v=bxuYDT-BWaI",
+        "duration": 4,
+        "title": "APIs Explained (in 4 Minutes)"
+    },
+    "Introduction to APIs - JSON Data Format": {
+        "url": "https://youtube.com/watch?v=iiADhChRriM",
+        "duration": 12,
+        "title": "Learn JSON in 10 Minutes"
+    },
+    "Introduction to APIs - Consuming APIs (Frontend)": {
+        "url": "https://youtube.com/watch?v=WXsD0ZgxjRw",
+        "duration": 187,
+        "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)"
+    },
+    "Introduction to APIs - Public APIs & Authentication": {
+        "url": "https://youtube.com/watch?v=WXsD0ZgxjRw",
+        "duration": 187,
+        "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)"
+    },
+    "Introduction to APIs - API Endpoints & Parameters": {
+        "url": "https://youtube.com/watch?v=bxuYDT-BWaI",
+        "duration": 4,
+        "title": "APIs Explained (in 4 Minutes)"
+    },
+    "Introduction to APIs - Webhooks Basics": {
+        "url": "https://youtube.com/watch?v=K7Fl9EJ92cg",
+        "duration": 5,
+        "title": "APIs vs Webhooks"
+    },
+    "Introduction to APIs - Reading API Documentation": {
+        "url": "https://youtube.com/watch?v=bxuYDT-BWaI",
+        "duration": 4,
+        "title": "APIs Explained (in 4 Minutes)"
+    },
+    "Introduction to APIs - Common API Errors": {
+        "url": "https://youtube.com/watch?v=bxuYDT-BWaI",
+        "duration": 4,
+        "title": "APIs Explained (in 4 Minutes)"
+    },
+    "Introduction to APIs - Final Project: Movie Finder App": {
+        "url": "https://youtube.com/watch?v=WXsD0ZgxjRw",
+        "duration": 187,
+        "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)"
+    },
+    "API Gateway & Rate Limiting - Role of the API Gateway": {
+        "url": "https://youtube.com/watch?v=6ULyxuHKxg8",
+        "duration": 3,
+        "title": "What is API Gateway?"
+    },
+    "API Gateway & Rate Limiting - Gateway Providers": {
+        "url": "https://youtube.com/watch?v=6ULyxuHKxg8",
+        "duration": 3,
+        "title": "What is API Gateway?"
+    },
+    "API Gateway & Rate Limiting - Request Routing & Transformation": {
+        "url": "https://youtube.com/watch?v=6ULyxuHKxg8",
+        "duration": 3,
+        "title": "What is API Gateway?"
+    },
+    "API Gateway & Rate Limiting - Rate Limiting Concepts": {
+        "url": "https://youtube.com/watch?v=OaS5HKBCW38",
+        "duration": 5,
+        "title": "Kong API Gateway: Rate Limiting Tutorial | Protect Your API from Overload"
+    },
+    "API Gateway & Rate Limiting - Implementing Rate Limiting": {
+        "url": "https://youtube.com/watch?v=OaS5HKBCW38",
+        "duration": 5,
+        "title": "Kong API Gateway: Rate Limiting Tutorial | Protect Your API from Overload"
+    },
+    "API Gateway & Rate Limiting - Authentication at the Edge": {
+        "url": "https://youtube.com/watch?v=6ULyxuHKxg8",
+        "duration": 3,
+        "title": "What is API Gateway?"
+    },
+    "API Gateway & Rate Limiting - Caching Responses": {
+        "url": "https://youtube.com/watch?v=h45UVqAgg-M",
+        "duration": 5,
+        "title": "AWS HTTP API Gateway Throttling (API Rate Limiting)"
+    },
+    "API Gateway & Rate Limiting - Analytics & Monetization": {
+        "url": "https://youtube.com/watch?v=6ULyxuHKxg8",
+        "duration": 3,
+        "title": "What is API Gateway?"
+    },
+    "API Gateway & Rate Limiting - Handling CORS centrally": {
+        "url": "https://youtube.com/watch?v=7Fu8ZqJrv3k",
+        "duration": 4,
+        "title": "AWS API Gateway 👉 Enable CORS Tutorial 🔥"
+    },
+    "API Gateway & Rate Limiting - Final Project: Gateway Setup": {
+        "url": "https://youtube.com/watch?v=0p27rsJVOrw",
+        "duration": 11,
+        "title": "Securing and Rate Limiting API calls using API Gateway || Secure and Rate Limit API  || GSP882"
+    },
+    "gRPC & Protocol Buffers - RPC vs REST": {
+        "url": "https://youtube.com/watch?v=gnchfOojMk4",
+        "duration": 6,
+        "title": "What is RPC? gRPC Introduction."
+    },
+    "gRPC & Protocol Buffers - Introduction to Protocol Buffers": {
+        "url": "https://youtube.com/watch?v=PSe4GuLOFZw",
+        "duration": 5,
+        "title": "gRPC and Protocol Buffers in 6 Minutes"
+    },
+    "gRPC & Protocol Buffers - HTTP/2 Fundamentals": {
+        "url": "https://youtube.com/watch?v=x-ktwMTN0Yw",
+        "duration": 16,
+        "title": "gRPC Tutorial [Part 1] - gRPC Basics - Protocol Buffers - HTTP2 | gRPC Course"
+    },
+    "gRPC & Protocol Buffers - Unary RPC": {
+        "url": "https://youtube.com/watch?v=gnchfOojMk4",
+        "duration": 6,
+        "title": "What is RPC? gRPC Introduction."
+    },
+    "gRPC & Protocol Buffers - Server Streaming RPC": {
+        "url": "https://youtube.com/watch?v=gnchfOojMk4",
+        "duration": 6,
+        "title": "What is RPC? gRPC Introduction."
+    },
+    "gRPC & Protocol Buffers - Client Streaming RPC": {
+        "url": "https://youtube.com/watch?v=hVrwuMnCtok",
+        "duration": 7,
+        "title": "What is gRPC? (Remote Procedure Calls)"
+    },
+    "gRPC & Protocol Buffers - Bidirectional Streaming RPC": {
+        "url": "https://youtube.com/watch?v=gnchfOojMk4",
+        "duration": 6,
+        "title": "What is RPC? gRPC Introduction."
+    },
+    "gRPC & Protocol Buffers - Error Handling & Status Codes": {
+        "url": "https://youtube.com/watch?v=PSe4GuLOFZw",
+        "duration": 5,
+        "title": "gRPC and Protocol Buffers in 6 Minutes"
+    },
+    "gRPC & Protocol Buffers - gRPC Web & API Gateways": {
+        "url": "https://youtube.com/watch?v=gnchfOojMk4",
+        "duration": 6,
+        "title": "What is RPC? gRPC Introduction."
+    },
+    "gRPC & Protocol Buffers - Final Project: High-Speed Microservice": {
+        "url": "https://youtube.com/watch?v=PSe4GuLOFZw",
+        "duration": 5,
+        "title": "gRPC and Protocol Buffers in 6 Minutes"
+    },
+    "Third-Party API Integration - OAuth for Integrations": {
+        "url": "https://youtube.com/watch?v=UrptzZbycm4",
+        "duration": 25,
+        "title": "Setting Up OAuth and Calling Oracle Integration APIs: A Step-by-Step Guide"
+    },
+    "Third-Party API Integration - Payment Gateways (Stripe)": {
+        "url": "https://youtube.com/watch?v=qQS4OxqPTTw",
+        "duration": 2,
+        "title": "How to Integrate Stripe Payment Gateway in Websites [2025 Full Guide]"
+    },
+    "Third-Party API Integration - Handling Webhooks Securely": {
+        "url": "https://youtube.com/watch?v=YwP_3s70_qQ",
+        "duration": 12,
+        "title": "Secure Access Webhooks | Push Security Events | Third-Party Integration"
+    },
+    "Third-Party API Integration - Email APIs (SendGrid/Resend)": {
+        "url": "https://youtube.com/watch?v=ArSpsfcGj4M",
+        "duration": 8,
+        "title": "How to Send Emails with Python"
+    },
+    "Third-Party API Integration - SMS & Voice (Twilio)": {
+        "url": "https://youtube.com/watch?v=4jUMqutYmyE",
+        "duration": 203,
+        "title": "Learn Twilio Messaging, Voice, and Serverless (Full Course!)"
+    },
+    "Third-Party API Integration - Cloud Storage (AWS S3/Cloudinary)": {
+        "url": "https://youtube.com/watch?v=XGcoeEyt2UM",
+        "duration": 45,
+        "title": "AWS S3 Tutorial For Beginners | AWS S3 Bucket Tutorial | AWS Tutorial For Beginners | Simplilearn"
+    },
+    "Third-Party API Integration - AI Integration (OpenAI API)": {
+        "url": "https://youtube.com/watch?v=3U4Cz0CATEc",
+        "duration": 3,
+        "title": "How to Integrate OpenAI API into Your App"
+    },
+    "Third-Party API Integration - Error Handling & Retries": {
+        "url": "https://youtube.com/watch?v=gVarmQJJKMQ",
+        "duration": 16,
+        "title": "advanced error handling in rest apis techniques and"
+    },
+    "Third-Party API Integration - Mocking External APIs": {
+        "url": "https://youtube.com/watch?v=-2qEajbJHxc",
+        "duration": 6,
+        "title": "Spring Boot Test - Mock third-party API with WireMock"
+    },
+    "Third-Party API Integration - Final Project: SaaS Starter Template": {
+        "url": "https://youtube.com/watch?v=bW-ji7AT1cc",
+        "duration": 2,
+        "title": "APIs Explained with Real Use Cases"
+    },
+    "MongoDB - Introduction to MongoDB": {
+        "url": "https://youtube.com/watch?v=XnRS82MWFyc",
+        "duration": 22,
+        "title": "Introduction To MongoDB | MongoDB Tutorial For Beginners | Learn MongoDB | Simplilearn"
+    },
+    "MongoDB - Installing and Running MongoDB": {
+        "url": "https://youtube.com/watch?v=tC49Nzm6SyM",
+        "duration": 7,
+        "title": "How to install MongoDB 8 on Windows 11 | Amit Thinks"
+    },
+    "MongoDB - Basic CRUD Operations": {
+        "url": "https://youtube.com/watch?v=2KlFHHXDuG8",
+        "duration": 28,
+        "title": "MongoDB Crash Course - Basic CRUD Operations"
+    },
+    "MongoDB - Advanced Querying": {
+        "url": "https://youtube.com/watch?v=2CPBMPpvUvU",
+        "duration": 20,
+        "title": "MongoDB Advanced Queries - AND, OR, REGEX, ALL, IN [MongoDB# 5]"
+    },
+    "MongoDB - Data Modeling Basics": {
+        "url": "https://youtube.com/watch?v=hmGz79ae2AY",
+        "duration": 7,
+        "title": "MongoDB Data Modeling and Schema Fundamentals | From Relational to Document Model"
+    },
+    "MongoDB - Indexing for Performance": {
+        "url": "https://youtube.com/watch?v=2KFtaZw4u90",
+        "duration": 13,
+        "title": "MongoDB Indexing Guide: How to Create, View, and Drop Indexes (Tutorial)"
+    },
+    "MongoDB - The Aggregation Pipeline": {
+        "url": "https://youtube.com/watch?v=7F0a1_ZLepI",
+        "duration": 9,
+        "title": "How to Build an Aggregation Pipeline in MongoDB Atlas"
+    },
+    "MongoDB - Mongoose for Node.js": {
+        "url": "https://youtube.com/watch?v=-PdjUx9JZ2E",
+        "duration": 17,
+        "title": "Intro to MongoDB and Mongoose | Node.js Tutorials for Beginners"
+    },
+    "MongoDB - MongoDB Atlas Deployment": {
+        "url": "https://youtube.com/watch?v=HtkjlXIIejg",
+        "duration": 16,
+        "title": "MongoDB Atlas Tutorial: Deploying Your Database to the Cloud (Step-by-Step Tutorial) | Part #95"
+    },
+    "MongoDB - Building a Blog API": {
+        "url": "https://youtube.com/watch?v=-foo92lFIto",
+        "duration": 16,
+        "title": "How to Build a Blog with Node.js, Express & MongoDB - PART 1"
+    }
+}

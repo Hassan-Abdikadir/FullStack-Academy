@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs, reports & temporary files
+tmp/
+logs/
+reports/
+*.log
+*-err.txt
+build*.txt
+eslint*.txt
+all_files.txt
+
+# OS & editor files
+.DS_Store
+Thumbs.db

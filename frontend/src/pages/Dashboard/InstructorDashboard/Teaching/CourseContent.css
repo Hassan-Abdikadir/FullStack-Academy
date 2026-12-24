@@ -1,0 +1,272 @@
+/* ================================================================
+   CourseContent (Curriculum Builder) Premium CSS — 2026
+================================================================ */
+
+.cc-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+/* ── Container for Lessons ── */
+.cc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: rgba(8,12,30,0.6);
+  border: 1px solid rgba(255,255,255,0.04);
+  border-radius: 24px;
+  padding: 24px;
+  backdrop-filter: blur(14px);
+}
+
+.cc-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.cc-list-header h2 {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #fff;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ── Lesson Items ── */
+.cc-lesson-item {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 18px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+.cc-lesson-item:hover {
+  background: rgba(255,255,255,0.04);
+  border-color: rgba(99,102,241,0.25);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2), 0 0 20px rgba(99,102,241,0.05);
+  transform: translateY(-2px);
+}
+
+.cc-drag-handle {
+  color: rgba(255,255,255,0.2);
+  cursor: grab;
+  padding: 4px;
+  border-radius: 6px;
+  transition: color 0.2s, background 0.2s;
+}
+.cc-drag-handle:active { cursor: grabbing; }
+.cc-lesson-item:hover .cc-drag-handle {
+  color: rgba(255,255,255,0.5);
+  background: rgba(255,255,255,0.05);
+}
+
+.cc-lesson-num {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(99,102,241,0.15), rgba(139,92,246,0.15));
+  border: 1px solid rgba(99,102,241,0.2);
+  color: #818cf8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 900;
+  flex-shrink: 0;
+  box-shadow: inset 0 2px 4px rgba(255,255,255,0.05);
+}
+
+.cc-lesson-info { flex: 1; min-width: 0; }
+.cc-lesson-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.cc-lesson-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cc-lesson-badge {
+  padding: 3px 10px;
+  border-radius: 8px;
+  background: rgba(16,185,129,0.12);
+  border: 1px solid rgba(16,185,129,0.25);
+  color: #10b981;
+  font-size: 0.65rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cc-lesson-meta {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.4);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.cc-lesson-meta span { display: flex; align-items: center; gap: 4px; }
+
+.cc-lesson-actions { display: flex; gap: 8px; opacity: 0.6; transition: opacity 0.2s; }
+.cc-lesson-item:hover .cc-lesson-actions { opacity: 1; }
+
+
+/* ── Add Lesson Form Form ── */
+.cc-add-form {
+  background: linear-gradient(135deg, rgba(99,102,241,0.04), rgba(99,102,241,0.01));
+  border: 1px solid rgba(99,102,241,0.3);
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2), inset 0 2px 10px rgba(99,102,241,0.05);
+}
+.cc-add-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.cc-add-header h3 {
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: #fff;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.cc-add-header h3 svg { color: #818cf8; }
+
+
+/* ── Right Panel Stats ── */
+.cc-stats-card {
+  background: linear-gradient(135deg, rgba(16,185,129,0.05), rgba(8,16,48,0.8));
+  border: 1px solid rgba(16,185,129,0.15);
+  border-radius: 24px;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+}
+.cc-stats-card::after {
+  content: ''; position: absolute;
+  top: -50px; right: -50px;
+  width: 150px; height: 150px;
+  background: radial-gradient(circle, rgba(16,185,129,0.1) 0%, transparent 70%);
+  border-radius: 50%; pointer-events: none;
+}
+.cc-stats-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(16,185,129,0.15), rgba(16,185,129,0.05));
+  color: #10b981;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 16px rgba(16,185,129,0.1);
+}
+.cc-stats-card h3 { margin: 0 0 8px; font-size: 1.1rem; font-weight: 900; color: #fff; }
+.cc-stats-card p { margin: 0 0 20px; font-size: 0.85rem; color: rgba(255,255,255,0.45); line-height: 1.6; }
+
+.cc-stat-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 16px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.04);
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+.cc-stat-lbl { font-size: 0.8rem; color: rgba(255,255,255,0.4); font-weight: 700; }
+.cc-stat-val { font-size: 0.95rem; font-weight: 900; color: #fff; }
+.cc-stat-val.active { color: #10b981; text-shadow: 0 0 10px rgba(16,185,129,0.4); }
+.cc-stat-val.draft { color: #f59e0b; }
+
+/* ── Coming Soon Panel ── */
+.cc-soon-card {
+  background: rgba(255,255,255,0.015);
+  border: 1px dashed rgba(255,255,255,0.15);
+  border-radius: 24px;
+  padding: 24px;
+}
+.cc-soon-card h3 { margin: 0 0 16px; font-size: 1rem; font-weight: 900; color: #fff; }
+.cc-soon-btn {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.04);
+  color: rgba(255,255,255,0.3);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: not-allowed;
+  transition: all 0.2s;
+}
+.cc-soon-btn:hover { background: rgba(255,255,255,0.04); color: rgba(255,255,255,0.5); }
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .cc-layout { grid-template-columns: 1fr; }
+  .cc-list { padding: 16px; }
+  .cc-lesson-item { flex-wrap: wrap; padding: 16px; }
+}
+
+/* ================================================================
+   COURSE CONTENT — LIGHT MODE OVERRIDES
+================================================================ */
+html[class*="-light-mode"] .cc-list {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
+}
+html[class*="-light-mode"] .cc-list-header h2 { color: #0f172a !important; font-weight: 900 !important; }
+html[class*="-light-mode"] .cc-lesson-item {
+  background: #f8fafc !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+html[class*="-light-mode"] .cc-lesson-item:hover {
+  background: #f1f5f9 !important;
+  border-color: rgba(99, 102, 241, 0.3) !important;
+}
+html[class*="-light-mode"] .cc-lesson-title { color: #0f172a !important; font-weight: 800 !important; }
+html[class*="-light-mode"] .cc-lesson-meta { color: #64748b !important; }
+html[class*="-light-mode"] .cc-add-form {
+  background: #ffffff !important;
+  border-color: rgba(99, 102, 241, 0.25) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
+}
+html[class*="-light-mode"] .cc-add-header h3 { color: #0f172a !important; }
+html[class*="-light-mode"] .cc-stats-card {
+  background: #ffffff !important;
+  border-color: rgba(16, 185, 129, 0.2) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
+}
+html[class*="-light-mode"] .cc-stats-card h3 { color: #0f172a !important; }
+html[class*="-light-mode"] .cc-stats-card p { color: #475569 !important; }
+html[class*="-light-mode"] .cc-stat-row {
+  background: #f8fafc !important;
+  border-color: rgba(15, 23, 42, 0.06) !important;
+}
+html[class*="-light-mode"] .cc-stat-lbl { color: #475569 !important; }
+html[class*="-light-mode"] .cc-stat-val { color: #0f172a !important; }

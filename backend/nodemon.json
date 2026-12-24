@@ -1,0 +1,23 @@
+{
+  "watch": [
+    "server.js",
+    "controllers",
+    "models",
+    "routes",
+    "middleware",
+    "config",
+    "services",
+    "utils",
+    "chatbot"
+  ],
+  "ext": "js,json,env",
+  "ignore": [
+    "node_modules",
+    "tmp*",
+    "*.log",
+    "*.txt",
+    "*.pdf",
+    "data"
+  ],
+  "delay": "100"
+}

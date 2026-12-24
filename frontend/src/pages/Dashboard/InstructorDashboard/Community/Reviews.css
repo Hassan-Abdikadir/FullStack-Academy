@@ -1,0 +1,264 @@
+/* ================================================================
+   Reviews "God-Level" X-Tier CSS — 2026 Edition
+================================================================ */
+
+:root {
+  --rev-primary: #f59e0b;
+  --rev-secondary: #6366f1;
+  --rev-accent: #ec4899;
+  --rev-bg-card: rgba(13, 17, 34, 0.7);
+  --rev-border: rgba(255, 255, 255, 0.08);
+}
+
+/* ── Stats Summary ── */
+.rev-stats-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.rev-stat-card {
+  background: var(--rev-bg-card);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid var(--rev-border);
+  border-radius: 28px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: all 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.rev-stat-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(245, 158, 11, 0.4);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(245, 158, 11, 0.2);
+}
+
+.rev-stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rev-stat-main {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.rev-stat-val {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: -1px;
+}
+
+.rev-stat-suffix {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--rev-primary);
+}
+
+.rev-stat-label {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.4);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ── Star Toggle Filter ── */
+.rev-filter-stars {
+  display: flex;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.02);
+  padding: 6px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.rev-star-btn {
+  padding: 8px 14px;
+  border-radius: 12px;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+.rev-star-btn.active {
+  background: rgba(245, 158, 11, 0.12);
+  color: var(--rev-primary);
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.1);
+}
+
+/* ── Feedback Cards ── */
+.rev-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rev-card {
+  background: var(--rev-bg-card);
+  backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid var(--rev-border);
+  border-radius: 30px;
+  padding: 28px;
+  transition: all 0.3s ease;
+}
+
+.rev-card:hover {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(245, 158, 11, 0.2);
+}
+
+.rev-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.rev-user-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.rev-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--rev-primary), var(--rev-accent));
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.rev-user-name {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.rev-meta {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.35);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.rev-stars-box {
+  display: flex;
+  gap: 3px;
+}
+
+.rev-comment {
+  margin: 0 0 24px 64px;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+.rev-actions {
+  margin-left: 64px;
+  display: flex;
+  gap: 16px;
+}
+
+.rev-btn-action {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 8px 18px;
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.8rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.rev-btn-action:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.rev-btn-action.reply:hover {
+  border-color: var(--rev-secondary);
+  color: var(--rev-secondary);
+  box-shadow: 0 5px 15px rgba(99, 102, 241, 0.2);
+}
+
+.rev-btn-action.report:hover {
+  border-color: #f43f5e;
+  color: #f43f5e;
+  box-shadow: 0 5px 15px rgba(244, 63, 94, 0.2);
+}
+
+/* ── Reply Box ── */
+.rev-reply-box {
+  margin-left: 64px;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  margin-top: 16px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .rev-comment, .rev-actions, .rev-reply-box {
+    margin-left: 0;
+  }
+}
+
+/* ================================================================
+   REVIEWS — LIGHT MODE OVERRIDES
+================================================================ */
+html[class*="-light-mode"] .rev-stat-card {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
+}
+html[class*="-light-mode"] .rev-stat-val { color: #0f172a !important; font-weight: 900 !important; }
+html[class*="-light-mode"] .rev-stat-label { color: #475569 !important; }
+html[class*="-light-mode"] .rev-filter-stars { background: #f8fafc !important; border-color: rgba(15, 23, 42, 0.08) !important; }
+
+html[class*="-light-mode"] .rev-card {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
+}
+html[class*="-light-mode"] .rev-user-name { color: #0f172a !important; font-weight: 800 !important; }
+html[class*="-light-mode"] .rev-meta { color: #64748b !important; }
+html[class*="-light-mode"] .rev-comment { color: #1e293b !important; font-weight: 500 !important; }
+html[class*="-light-mode"] .rev-btn-action {
+  background: #f8fafc !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+  color: #334155 !important;
+}

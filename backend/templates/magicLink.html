@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Magic Link – FullStack Academy</title>
+</head>
+<body style="margin:0;padding:0;background-color:#060B18;font-family:'Segoe UI',Arial,sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#060B18;min-height:100vh;">
+    <tr>
+      <td align="center" style="padding:40px 16px;">
+        <table width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;border-radius:28px;overflow:hidden;background:linear-gradient(145deg,#0F1629 0%,#111827 100%);border:1px solid rgba(99,102,241,0.25);box-shadow:0 0 60px rgba(99,102,241,0.12);">
+          <tr>
+            <td style="padding:0;">
+              <div style="height:4px;background:linear-gradient(90deg,#0563f3 0%,#7c3aed 100%);"></div>
+              <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="padding:40px 48px 32px;text-align:center;">
+                    <div style="display:inline-block;">
+                      <table cellpadding="0" cellspacing="0" border="0" style="margin:0 auto;">
+                        <tr>
+                          <td style="background:linear-gradient(135deg,#0563f3 0%,#7c3aed 100%);border-radius:16px;padding:2px;">
+                            <div style="background:#0F1629;border-radius:14px;padding:12px 28px;">
+                              <span style="font-size:20px;font-weight:900;color:#ffffff;">FullStack Academy</span>
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+                    </div>
+                    <h1 style="margin:24px 0 6px;font-size:28px;font-weight:900;color:#f1f5f9;">One-Tap Sign In</h1>
+                    <p style="margin:0;font-size:14px;color:#7c3aed;text-transform:uppercase;letter-spacing:1px;">Magic Link</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 48px 40px;text-align:center;">
+              <p style="font-size:16px;color:#cbd5e1;line-height:1.6;margin-bottom:32px;">Click the button below to sign in instantly to your account. No password required.</p>
+              
+              <a href="{{magicLink}}" style="display:inline-block;padding:16px 40px;background:linear-gradient(135deg,#0563f3 0%,#7c3aed 100%);color:#ffffff;text-decoration:none;border-radius:14px;font-weight:800;font-size:16px;box-shadow:0 8px 24px rgba(5,99,243,0.4);">Sign In Instantly</a>
+
+              <p style="margin-top:32px;font-size:13px;color:#64748b;">This link is valid for 15 minutes and can only be used once.</p>
+              <p style="font-size:11px;color:#475569;margin-top:8px;">If you're having trouble with the button, copy and paste this URL into your browser:<br>{{magicLink}}</p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:20px 48px;text-align:center;background:rgba(5,99,243,0.02);border-top:1px solid rgba(255,255,255,0.05);">
+              <p style="margin:0;font-size:11px;color:#475569;">© 2026 FullStack Academy · Passwordless Authentication</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

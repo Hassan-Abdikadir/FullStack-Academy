@@ -1,0 +1,240 @@
+/* ============================================================
+   404 NOT FOUND PAGE — Premium 2026 Dark Glassmorphism Design
+   ============================================================ */
+
+.not-found-page {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    position: relative;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ── Background ──────────────────────────────────────────── */
+.nf-bg-container {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    z-index: 0;
+    pointer-events: none;
+}
+.nf-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.25;
+    animation: bgDrift 15s infinite alternate ease-in-out;
+}
+.nf-glow-1 {
+    width: 50vw; height: 50vw;
+    background: rgba(244, 63, 94, 0.2); /* Rose tone for error */
+    top: -10%; left: -10%;
+    animation-duration: 14s;
+}
+.nf-glow-2 {
+    width: 60vw; height: 60vw;
+    background: rgba(139, 92, 246, 0.15); /* Purple tone */
+    bottom: -10%; right: -10%;
+    animation-duration: 18s;
+    animation-delay: 2s;
+}
+.nf-grid {
+    position: absolute;
+    inset: 0;
+    background-image: 
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+}
+.nf-particles { position: absolute; inset: 0; }
+.nf-particle {
+    position: absolute;
+    width: 2px; height: 2px;
+    background: rgba(244, 63, 94, 0.4);
+    border-radius: 50%;
+    filter: blur(1px);
+    animation: particleFloat 15s infinite linear;
+}
+
+/* ── Main Content ────────────────────────────────────────── */
+.nf-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.nf-content {
+    text-align: center;
+    max-width: 600px;
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 32px;
+    padding: 60px 40px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+}
+
+/* ── Glitch Effect 404 ───────────────────────────────────── */
+.nf-glitch-wrapper {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+.nf-404 {
+    font-size: clamp(6rem, 15vw, 10rem);
+    font-weight: 900;
+    line-height: 1;
+    margin: 0;
+    background: linear-gradient(135deg, #f43f5e 0%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    position: relative;
+    letter-spacing: -0.05em;
+}
+.nf-404::before, .nf-404::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--bg-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.nf-404::before {
+    left: 4px;
+    text-shadow: -2px 0 #3b82f6;
+    animation: glitch-anim-1 2s infinite linear alternate-reverse;
+}
+.nf-404::after {
+    left: -4px;
+    text-shadow: -2px 0 #f43f5e;
+    animation: glitch-anim-2 3s infinite linear alternate-reverse;
+}
+
+@keyframes glitch-anim-1 {
+    0% { clip-path: inset(20% 0 80% 0); }
+    20% { clip-path: inset(60% 0 10% 0); }
+    40% { clip-path: inset(40% 0 50% 0); }
+    60% { clip-path: inset(80% 0 5% 0); }
+    80% { clip-path: inset(10% 0 70% 0); }
+    100% { clip-path: inset(30% 0 20% 0); }
+}
+@keyframes glitch-anim-2 {
+    0% { clip-path: inset(10% 0 60% 0); }
+    20% { clip-path: inset(80% 0 5% 0); }
+    40% { clip-path: inset(30% 0 20% 0); }
+    60% { clip-path: inset(70% 0 10% 0); }
+    80% { clip-path: inset(20% 0 50% 0); }
+    100% { clip-path: inset(50% 0 30% 0); }
+}
+
+/* ── Text ────────────────────────────────────────────────── */
+.nf-title {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 16px;
+}
+.nf-desc {
+    font-size: 1rem;
+    color: #94a3b8;
+    line-height: 1.6;
+    margin-bottom: 36px;
+}
+
+/* ── Actions ─────────────────────────────────────────────── */
+.nf-actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+.nf-btn-primary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #1d4ed8, #7c3aed);
+    color: #fff;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 700;
+    box-shadow: 0 4px 18px rgba(29,78,216,0.35);
+    transition: all 0.3s cubic-bezier(0.22,1,0.36,1);
+    border: none;
+    cursor: pointer;
+}
+.nf-btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(29,78,216,0.5);
+    filter: brightness(1.1);
+}
+.nf-btn-secondary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    background: rgba(255,255,255,0.05);
+    color: #cbd5e1;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.nf-btn-secondary:hover {
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* ── Quick Links ─────────────────────────────────────────── */
+.nf-quick-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+}
+.nf-quick-links span {
+    color: #64748b;
+    font-weight: 600;
+}
+.nf-quick-links a {
+    color: #3b82f6;
+    text-decoration: none;
+    transition: color 0.2s;
+    position: relative;
+}
+.nf-quick-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px; left: 0; right: 0;
+    height: 1px;
+    background: #3b82f6;
+    transform: scaleX(0);
+    transition: transform 0.3s;
+}
+.nf-quick-links a:hover { color: #60a5fa; }
+.nf-quick-links a:hover::after { transform: scaleX(1); }
+
+@media (max-width: 640px) {
+    .nf-content { padding: 40px 20px; }
+    .nf-actions { flex-direction: column; }
+    .nf-btn-primary, .nf-btn-secondary { width: 100%; justify-content: center; }
+}

@@ -1,0 +1,226 @@
+/* ================================================================
+   Notifications "God-Level" X-Tier CSS — 2026 Edition
+================================================================ */
+
+:root {
+  --ntf-unread: #818cf8;
+  --ntf-payment: #10b981;
+  --ntf-message: #0563f3;
+  --ntf-course: #8b5cf6;
+  --ntf-default: #f59e0b;
+  --ntf-bg: rgba(10, 14, 30, 0.7);
+  --ntf-border: rgba(255, 255, 255, 0.08);
+}
+
+/* ── Container ── */
+.ntf-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Premium Notification Card ── */
+.ntf-card {
+  position: relative;
+  background: var(--ntf-bg);
+  backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid var(--ntf-border);
+  border-radius: 24px;
+  padding: 24px;
+  display: flex;
+  gap: 20px;
+  transition: all 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+  overflow: hidden;
+}
+
+.ntf-card::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0; width: 4px;
+  background: var(--type-color, var(--ntf-default));
+  opacity: 0.3;
+  transition: opacity 0.3s;
+}
+
+.ntf-card.is-unread {
+  background: rgba(129, 140, 248, 0.06);
+  border-color: rgba(129, 140, 248, 0.2);
+  box-shadow: inset 0 0 20px rgba(129, 140, 248, 0.05);
+}
+
+.ntf-card.is-unread::before {
+  opacity: 1;
+  box-shadow: 0 0 15px var(--type-color, var(--ntf-default));
+}
+
+.ntf-card:hover {
+  transform: translateX(8px);
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* ── Icon Box ── */
+.ntf-icon-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.ntf-card:hover .ntf-icon-box {
+  background: var(--type-color, var(--ntf-default));
+  color: #fff !important;
+  transform: scale(1.1) rotate(-5deg);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ── Content ── */
+.ntf-content {
+  flex: 1;
+}
+
+.ntf-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.ntf-title {
+  font-size: 1rem;
+  font-weight: 900;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ntf-unread-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ntf-unread);
+  box-shadow: 0 0 10px var(--ntf-unread);
+}
+
+.ntf-time {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.3);
+  font-weight: 700;
+}
+
+.ntf-message {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.6;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+/* ── Actions ── */
+.ntf-footer {
+  display: flex;
+  gap: 12px;
+}
+
+.ntf-btn-action {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 6px 14px;
+  border-radius: 10px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.75rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ntf-btn-action:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.ntf-btn-delete {
+  margin-left: auto;
+  color: #f43f5e;
+  opacity: 0.4;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.ntf-card:hover .ntf-btn-delete {
+  opacity: 1;
+}
+
+.ntf-btn-delete:hover {
+  transform: scale(1.2);
+}
+
+/* ── Filter Buttons ── */
+.ntf-filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.ntf-filter-btn {
+  padding: 10px 22px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.02);
+  color: rgba(255, 255, 255, 0.4);
+  font-weight: 800;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ntf-filter-btn.active {
+  background: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+  border-color: rgba(245, 158, 11, 0.3);
+  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.15);
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .ntf-card {
+    padding: 16px;
+    gap: 12px;
+  }
+  .ntf-icon-box {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* ================================================================
+   NOTIFICATIONS — LIGHT MODE OVERRIDES
+================================================================ */
+html[class*="-light-mode"] .ntf-card {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
+}
+html[class*="-light-mode"] .ntf-card.is-unread {
+  background: #f8fafc !important;
+  border-color: rgba(129, 140, 248, 0.3) !important;
+}
+html[class*="-light-mode"] .ntf-title { color: #0f172a !important; font-weight: 800 !important; }
+html[class*="-light-mode"] .ntf-time { color: #64748b !important; }
+html[class*="-light-mode"] .ntf-message { color: #475569 !important; }
+html[class*="-light-mode"] .ntf-filter-btn {
+  background: #f8fafc !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  color: #475569 !important;
+}

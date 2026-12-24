@@ -1,0 +1,294 @@
+/* ================================================================
+   Assignments "God-Level" X-Tier CSS — 2026 Edition
+================================================================ */
+
+:root {
+  --asg-primary: #10b981;
+  --asg-secondary: #6366f1;
+  --asg-accent: #f59e0b;
+  --asg-danger: #f43f5e;
+  --asg-bg-card: rgba(13, 17, 34, 0.75);
+  --asg-border: rgba(255, 255, 255, 0.08);
+  --asg-glow: rgba(16, 185, 129, 0.3);
+}
+
+/* ── Grid Container ── */
+.asg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 28px;
+  padding: 10px 0;
+}
+
+/* ── Premium Assignment Card ── */
+.asg-card {
+  position: relative;
+  background: var(--asg-bg-card);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid var(--asg-border);
+  border-radius: 30px;
+  padding: 28px;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.asg-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: radial-gradient(circle at top right, rgba(99, 102, 241, 0.12), transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.asg-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border-color: rgba(16, 185, 129, 0.4);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), 0 0 20px var(--asg-glow);
+}
+
+/* Animated Border for Active */
+.asg-card.is-active::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: 31px;
+  padding: 1px;
+  background: linear-gradient(90deg, transparent, #10b981, transparent, #6366f1, transparent);
+  background-size: 200% 100%;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: border-rotate 4s linear infinite;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+@keyframes border-rotate {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* ── Top Section ── */
+.asg-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1;
+}
+
+.asg-status {
+  padding: 6px 14px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.asg-status.active {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.2);
+}
+
+.asg-status.draft {
+  background: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+/* ── Title & Course ── */
+.asg-title {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  z-index: 1;
+}
+
+.asg-course {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.45);
+  z-index: 1;
+}
+
+.asg-course svg {
+  color: var(--asg-secondary);
+}
+
+/* ── Stats Glass Box ── */
+.asg-stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 8px;
+  z-index: 1;
+}
+
+.asg-stat-card {
+  background: rgba(0, 0, 0, 0.25);
+  padding: 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.3s ease;
+}
+
+.asg-stat-card:hover {
+  background: rgba(255, 255, 255, 0.03);
+  transform: translateY(-2px);
+}
+
+.asg-stat-val {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.asg-stat-lbl {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.35);
+  letter-spacing: 0.5px;
+}
+
+/* ── Footer Info ── */
+.asg-footer {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1;
+}
+
+.asg-due {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.asg-due.overdue {
+  color: var(--asg-danger);
+}
+
+/* ── Premium Button ── */
+.asg-btn-grade {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--asg-secondary), #4f46e5);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+  z-index: 1;
+}
+
+.asg-btn-grade:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(99, 102, 241, 0.3);
+  filter: brightness(1.1);
+}
+
+.asg-btn-grade svg {
+  transition: transform 0.3s ease;
+}
+
+.asg-btn-grade:hover svg {
+  transform: translateX(4px);
+}
+
+/* ── Empty State ── */
+.dash-empty {
+  padding: 80px 40px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 40px;
+  border: 2px dashed rgba(255, 255, 255, 0.05);
+  margin: 20px 0;
+}
+
+.dash-empty h3 {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.dash-empty p {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* ── Responsive Fixes ── */
+@media (max-width: 1200px) {
+  .asg-grid {
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .asg-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================================================================
+   ASSIGNMENTS — LIGHT MODE OVERRIDES
+================================================================ */
+html[class*="-light-mode"] .asg-card {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
+}
+html[class*="-light-mode"] .asg-card:hover {
+  border-color: rgba(16, 185, 129, 0.4) !important;
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08) !important;
+}
+html[class*="-light-mode"] .asg-title { color: #0f172a !important; }
+html[class*="-light-mode"] .asg-course { color: #475569 !important; }
+html[class*="-light-mode"] .asg-stat-card {
+  background: #f8fafc !important;
+  border-color: rgba(15, 23, 42, 0.06) !important;
+}
+html[class*="-light-mode"] .asg-stat-val { color: #0f172a !important; }
+html[class*="-light-mode"] .asg-stat-lbl { color: #475569 !important; }
+html[class*="-light-mode"] .asg-footer { border-top-color: rgba(15, 23, 42, 0.08) !important; }
+html[class*="-light-mode"] .asg-due { color: #64748b !important; }

@@ -1,0 +1,252 @@
+/* ================================================================
+   Quizzes "God-Level" X-Tier CSS — 2026 Edition
+================================================================ */
+
+:root {
+  --qz-primary: #f59e0b;
+  --qz-secondary: #60a5fa;
+  --qz-accent: #ec4899;
+  --qz-bg-card: rgba(18, 14, 8, 0.75);
+  --qz-border: rgba(255, 255, 255, 0.08);
+  --qz-glow: rgba(245, 158, 11, 0.3);
+}
+
+/* ── Grid Container ── */
+.qz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 28px;
+  padding: 10px 0;
+}
+
+/* ── Premium Quiz Card ── */
+.qz-card {
+  position: relative;
+  background: var(--qz-bg-card);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid var(--qz-border);
+  border-radius: 30px;
+  padding: 28px;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.qz-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: radial-gradient(circle at top right, rgba(245, 158, 11, 0.1), transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.qz-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border-color: rgba(245, 158, 11, 0.4);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6), 0 0 20px var(--qz-glow);
+}
+
+/* Animated Border for Active */
+.qz-card.is-active::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: 31px;
+  padding: 1px;
+  background: linear-gradient(90deg, transparent, #f59e0b, transparent, #ec4899, transparent);
+  background-size: 200% 100%;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: border-rotate 4s linear infinite;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+@keyframes border-rotate {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* ── Top Section ── */
+.qz-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1;
+}
+
+.qz-status {
+  padding: 6px 14px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.qz-status.active {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.2);
+}
+
+.qz-status.draft {
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ── Title & Course ── */
+.qz-title {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  z-index: 1;
+}
+
+.qz-course {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.45);
+  z-index: 1;
+}
+
+.qz-course svg {
+  color: var(--qz-primary);
+}
+
+/* ── Stats Glass Box ── */
+.qz-stats-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 8px;
+  z-index: 1;
+}
+
+.qz-stat-card {
+  background: rgba(0, 0, 0, 0.25);
+  padding: 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.3s ease;
+}
+
+.qz-stat-card:hover {
+  background: rgba(255, 255, 255, 0.03);
+  transform: translateY(-2px);
+}
+
+.qz-stat-val {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.qz-stat-lbl {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.35);
+  letter-spacing: 0.5px;
+}
+
+/* ── Premium Button ── */
+.qz-btn-view {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 1;
+}
+
+.qz-btn-view:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.qz-btn-view svg {
+  color: var(--qz-primary);
+}
+
+/* ── Empty State ── */
+.dash-empty {
+  padding: 80px 40px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 40px;
+  border: 2px dashed rgba(255, 255, 255, 0.05);
+  margin: 20px 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .qz-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================================================================
+   QUIZZES — LIGHT MODE OVERRIDES
+================================================================ */
+html[class*="-light-mode"] .qz-card {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
+}
+html[class*="-light-mode"] .qz-card:hover {
+  border-color: rgba(245, 158, 11, 0.4) !important;
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08) !important;
+}
+html[class*="-light-mode"] .qz-title { color: #0f172a !important; }
+html[class*="-light-mode"] .qz-course { color: #475569 !important; }
+html[class*="-light-mode"] .qz-stat-card {
+  background: #f8fafc !important;
+  border-color: rgba(15, 23, 42, 0.06) !important;
+}
+html[class*="-light-mode"] .qz-stat-val { color: #0f172a !important; }
+html[class*="-light-mode"] .qz-stat-lbl { color: #475569 !important; }
+html[class*="-light-mode"] .qz-btn-view {
+  background: #f1f5f9 !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+  color: #1e293b !important;
+}
+html[class*="-light-mode"] .qz-btn-view:hover {
+  background: #e2e8f0 !important;
+  color: #0f172a !important;
+}

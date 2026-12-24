@@ -1,0 +1,61 @@
+/* ================================================================
+   QR CODE SCANNER MODAL — Camera Scanner
+================================================================ */
+
+.qr-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: qrFadeIn 0.25s ease-out;
+}
+
+@keyframes qrFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.qr-modal-card {
+  width: 100%;
+  max-width: 380px;
+  background: rgba(8, 14, 44, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+  position: relative;
+}
+
+.qr-viewfinder {
+  width: 100%;
+  height: 240px;
+  background: #000;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  border: 2px dashed rgba(5, 99, 243, 0.5);
+  margin: 16px 0;
+}
+
+.qr-scan-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #0563f3;
+  box-shadow: 0 0 15px #0563f3;
+  animation: qrScan 2s infinite ease-in-out alternate;
+}
+
+@keyframes qrScan {
+  from { top: 0%; }
+  to { top: 96%; }
+}
